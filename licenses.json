@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-16",
-  "coverage": "Initial research: all 47 prefectures indexed via MEXT directory, selected prefectural guidance reviewed, two municipal FY2027 notices indexed (same city), other precedent and framework records identified. Not an exhaustive crawl of municipal sites, and no August 2027 appointment confirmed. Current Munakata attachments not retrievable; exact terms must be confirmed. Directory links may be stale.",
+  "coverage": "Initial research: all 47 prefectures indexed via MEXT directory, selected prefectural guidance reviewed, two municipal FY2027 notices indexed (same city), other precedent and framework records identified. Not an exhaustive crawl of municipal sites, and no August 2027 appointment confirmed. Current Munakata attachments not retrievable; exact terms must be confirmed. Directory links may be stale. Additional review identified Chiba's matching register and Kanagawa private-school selection framework; Nagasaki exam-linked backup. No claim of nationwide municipal completion.",
   "nationalSources": [
     {
       "label": "MEXT guidance and external professionals",
@@ -227,8 +227,8 @@
       "prefecture": "Chiba",
       "japanese": "千葉県",
       "phone": "043-223-4046",
-      "review": "Directory only",
-      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route.",
+      "review": "Matching registry verified",
+      "details": "Official registration mechanism for people without licenses seeking school matching; documented ES/JHS/HS English special-license awards. Actual appointment and exam requirements must be confirmed with employer. Rolling licensing intake April–February.",
       "sources": [
         {
           "label": "Licensing authority / official guidance",
@@ -263,8 +263,8 @@
       "prefecture": "Kanagawa",
       "japanese": "神奈川県",
       "phone": "045-210-8140",
-      "review": "Directory only",
-      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route.",
+      "review": "Private recruitment route verified",
+      "details": "Private school association provides selection and school nomination route for unlicensed professionals; graduate-level/equivalent ability requirement and special part-time stage. Current 2026 registration closed; monitor next cycle.",
       "sources": [
         {
           "label": "Licensing authority / official guidance",
@@ -273,6 +273,10 @@
         {
           "label": "MEXT contact directory",
           "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        },
+        {
+          "label": "Private school association special recruitment",
+          "url": "https://phsk.or.jp/faculty/"
         }
       ]
     },
@@ -426,7 +430,7 @@
       "japanese": "愛知県",
       "phone": "052-954-6772",
       "review": "Recommendation framework verified",
-      "details": "Official licensing page describes employer nomination and educational personnel assessment (documents, interview when required). Ordinary-license requirement in conventional teacher examination is distinct. Direct recruitment unverified.",
+      "details": "Official licensing page describes employer nomination and educational personnel assessment (documents, interview when required). Ordinary-license requirement in conventional teacher examination is distinct. Direct recruitment unverified. Official FAQ states regular public teachers outside Nagoya require passing the teacher recruitment exam.",
       "sources": [
         {
           "label": "Licensing authority / official guidance",
@@ -435,6 +439,10 @@
         {
           "label": "MEXT contact directory",
           "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        },
+        {
+          "label": "Official FAQ",
+          "url": "https://www.pref.aichi.jp/site/kyoinmenkyo/menkyo-qa.html"
         }
       ]
     },
@@ -767,8 +775,8 @@
       "prefecture": "Nagasaki",
       "japanese": "長崎県",
       "phone": "095-894-3331",
-      "review": "Directory only",
-      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route.",
+      "review": "Exam-linked public selection",
+      "details": "Official recruitment FAQ confirms special selection for English including elementary specialist, junior high and high school; not exam-free.",
       "sources": [
         {
           "label": "Licensing authority / official guidance",
@@ -777,6 +785,10 @@
         {
           "label": "MEXT contact directory",
           "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        },
+        {
+          "label": "Recruitment FAQ",
+          "url": "https://www.pref.nagasaki.jp/doc/page-770737.html"
         }
       ]
     },
@@ -1011,6 +1023,69 @@
         {
           "label": "FY2026 licensing procedure",
           "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/ksi/menkyo/121478.html"
+        }
+      ]
+    },
+    {
+      "id": "chiba-special-license-matching",
+      "employer": "Chiba Prefectural BOE",
+      "japanese": "千葉県 特別免許状につなぐための調査用紙",
+      "prefecture": "Chiba",
+      "category": "Matching registry / employer nomination",
+      "status": "Official matching mechanism — no guaranteed appointment",
+      "level": "Elementary / junior high / high school",
+      "license": "特別免許状（外国語・英語）",
+      "exam": "Register interest before identifying an employer. Actual employment and employer recommendation require separate confirmation; 教育職員検定 required for award. No ordinary teacher exam stated for the matching registration itself.",
+      "fit": "Strong lead: the registry explicitly accepts people without teaching licenses, with relevant expertise; historical elementary and junior high English license awards. Not evidence that ALT experience alone guarantees eligibility.",
+      "timing": "Registration link published; official licensing intake April through end of February on a rolling basis; no guaranteed August appointment.",
+      "contact": "0120-23-1008 (official licensing page); MEXT directory 043-223-4046",
+      "details": "Use the official link and search the electronic application service for 特別免許状につなぐための調査用紙. FY2023 award data: 12 elementary English, 9 junior high English, 7 high school English awards; no current employer specified. Ask whether the matching process can lead to direct fixed-term/part-time employment without ordinary 教員採用試験. Current shortage priorities named by the prefecture are high school welfare and nursing, but other subjects are welcomed.",
+      "sources": [
+        {
+          "label": "Official matching registry and award history",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/syokuin/menkyo/tokumen.html"
+        }
+      ]
+    },
+    {
+      "id": "kanagawa-private-special-recruitment-26",
+      "employer": "Kanagawa Private Junior and Senior High School Association",
+      "japanese": "神奈川県私立中学高等学校協会 教員特別募集枠",
+      "prefecture": "Kanagawa",
+      "category": "Separate private-school recruitment",
+      "status": "2026 registration closed — monitor next cycle",
+      "level": "Junior high / high school",
+      "license": "特別非常勤講師 → possible 特別免許状",
+      "exam": "Association first interview and individual school interviews, followed by school application for prefectural licensing assessment. No ordinary public teacher recruitment examination in published process.",
+      "fit": "Potential obstacle: four-year degree plus graduate-level study/completion or equivalent academic ability. Confirm whether professional English-teaching experience can satisfy equivalence; do not assume eligibility.",
+      "timing": "2026 briefing June 6/7; applications June 8–July 9, first interview July 25. School interviews for registered candidates Aug 2026–Mar 2027; future cycle and August 2027 appointment unconfirmed.",
+      "contact": "Association's official recruitment page",
+      "details": "English included; both JHS and HS teaching expected, including university entrance examination preparation. Initial employment as special part-time instructor, with progression to special license conditional on school nomination and assessment; not guaranteed. Part-time instructor pay set by school.",
+      "sources": [
+        {
+          "label": "Official association special recruitment process",
+          "url": "https://phsk.or.jp/faculty/"
+        }
+      ]
+    },
+    {
+      "id": "nagasaki-english-special-selection",
+      "employer": "Nagasaki Prefectural BOE",
+      "japanese": "長崎県 小学校英語専科等 特別採用選考",
+      "prefecture": "Nagasaki",
+      "category": "Alternative teacher examination",
+      "status": "Exam-linked backup only",
+      "level": "Elementary / junior high / high school",
+      "license": "No ordinary license required to sit English special selection; award conditions to verify",
+      "exam": "Official FAQ explicitly describes a special teacher recruitment selection, not direct hiring outside the exam.",
+      "fit": "CEFR B2 or above indicated; acceptable proof and other requirements must be checked. Not the primary exam-free target.",
+      "timing": "Current examination cycle not verified.",
+      "contact": "Official prefectural selection contact",
+      "details": "Retain as backup rather than mislabel as exam-free. Confirm school level, award procedure, recruitment date and selection format in current notice.",
+      "sources": [
+        {
+          "label": "Official teacher recruitment FAQ",
+          "url": "https://www.pref.nagasaki.jp/doc/page-770737.html"
         }
       ]
     }
