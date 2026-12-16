@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-16",
-  "coverage": "December 16, 2026 JST: additional priority-region and nationwide indexed searches, municipal sources, Hello Work, Indeed, ALT Direct, Jobs in Japan, JALT, Japan Source Signal and Reddit. Nagano City rolling pool added; Yamaguchi deadline corrected; JALT cross-reference added. No confirmed August 2027 start. Some direct retrieval failed; other boards and private schools not comprehensively checked. Not exhaustive.",
+  "asOf": "2026-12-17",
+  "coverage": "Dec 17: three combined Japanese/English searches targeting priority prefectures, nationwide municipal titles, ALT Direct, JALT and Jobs in Japan; results included official municipal notices, public-sector aggregator and Hello Work mirror. Urasoe closed; Niigata secondary pay/application details added; Ebetsu, Tochigi and Miyakonojo reconfirmed. Iwata dispatch procurement excluded. No confirmed August 2027 start. Other boards and individual municipalities/private schools not comprehensively checked.",
   "records": [
     {
       "id": "niigata-27",
@@ -11,9 +11,9 @@
       "cycle": "FY2027",
       "start": "2027-04-01",
       "deadline": "2027-01-22",
-      "pay": "Unverified",
+      "pay": "¥258,164/month (secondary summary; verify official PDF)",
       "compatibility": "Earlier than Aug 2027",
-      "details": "Reported application Dec 23–Jan 22. Part-time ALT; Japanese school English teaching experience. Current indexed official notice includes bilingual guidelines and application forms, but cached page showed prior cycle. Confirm terms. 025-226-3257 (prior cached page).",
+      "details": "Reported application Dec 23–Jan 22. Part-time ALT; Japanese school English teaching experience. Current indexed official notice includes bilingual guidelines and application forms, but cached page showed prior cycle. Confirm terms. 025-226-3257 (prior cached page). Dec 17: secondary summary reports postal arrival deadline, résumé/declaration, graduation certificate, residence-status evidence, applicable driving/qualification copies and stamped return envelope. Annual base ¥3,097,968 if 12 months paid at reported rate; not independently verified.",
       "sources": [
         {
           "label": "Official notice and documents",
@@ -28,7 +28,7 @@
           "url": "https://altpayjapan.com/guides/hiring-calendar"
         }
       ],
-      "indexed": "2026-12-16"
+      "indexed": "2026-12-17"
     },
     {
       "id": "nagano-26",
@@ -347,20 +347,20 @@
       "employer": "Urasoe City",
       "japanese": "浦添市",
       "prefecture": "Okinawa",
-      "status": "Open",
+      "status": "Closed",
       "cycle": "FY2027",
       "start": null,
       "deadline": "2026-12-16",
       "pay": "Unverified",
       "compatibility": "Unknown",
-      "details": "16 AET positions; deadline today, time unverified. Photo application, degree certificate, license copy requested (confirm if mandatory), passport and residence card; bilingual requirements.",
+      "details": "16 AET positions; deadline today, time unverified. Photo application, degree certificate, license copy requested (confirm if mandatory), passport and residence card; bilingual requirements. Deadline passed as of Dec 17. April start listed by ALT Direct, not independently confirmed.",
       "sources": [
         {
           "label": "Official bilingual notice and forms",
           "url": "https://cms.city.urasoe.lg.jp/doc/2026111800054/"
         }
       ],
-      "indexed": "2026-12-16"
+      "indexed": "2026-12-17"
     },
     {
       "id": "kitanakagusuku-27",
