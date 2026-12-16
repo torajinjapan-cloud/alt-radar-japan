@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-16",
-  "coverage": "Imported from the existing ALT Radar research index; no fresh live link verification in this migration. Some source excerpts or prior-cycle pay only. Nationwide coverage incomplete; no confirmed August 2027 start.",
+  "coverage": "December 16, 2026 JST: additional priority-region and nationwide indexed searches, municipal sources, Hello Work, Indeed, ALT Direct, Jobs in Japan, JALT, Japan Source Signal and Reddit. Nagano City rolling pool added; Yamaguchi deadline corrected; JALT cross-reference added. No confirmed August 2027 start. Some direct retrieval failed; other boards and private schools not comprehensively checked. Not exhaustive.",
   "records": [
     {
       "id": "niigata-27",
@@ -195,17 +195,21 @@
       "employer": "Yamaguchi City",
       "japanese": "山口市",
       "prefecture": "Yamaguchi",
-      "status": "Verify",
+      "status": "Closed",
       "cycle": "FY2027",
       "start": "2027-04-01",
-      "deadline": null,
+      "deadline": "2026-11-27",
       "pay": "Unverified",
       "compatibility": "Earlier than Aug 2027",
-      "details": "April start conflicts with August target; deadline and other conditions not extracted.",
+      "details": "FY2027 April 1, 2027–March 31, 2028. Application deadline November 27, 2026, 17:00. Submit to BOE school education division, post accepted. Health, pension and employment insurance listed. Compensation not yet extracted; guideline indexed but direct PDF retrieval unavailable.",
       "sources": [
         {
           "label": "Official notice",
           "url": "https://www.city.yamaguchi.lg.jp/site/kaikeinend/202475.html"
+        },
+        {
+          "label": "Official recruitment guidelines PDF",
+          "url": "https://www.city.yamaguchi.lg.jp/uploaded/attachment/127964.pdf"
         }
       ],
       "indexed": "2026-12-16"
@@ -462,6 +466,10 @@
         {
           "label": "Jobs in Japan",
           "url": "https://jobsinjapan.com/jobs/15070/direct-hire-alt-for-tokyo-board-of-education-5-820-yen-hour-2027-school-year/"
+        },
+        {
+          "label": "JALT historical cross-reference",
+          "url": "https://jalt-publications.org/jobs/30138-part-time-assistant-language-teacher-alt-tokyo-metropolitan-government-board-education"
         }
       ],
       "indexed": "2026-12-16"
@@ -694,6 +702,34 @@
         {
           "label": "Prior FY2026 official PDF",
           "url": "https://www.city.maebashi.gunma.jp/material/files/group/95/ShikiBoshuJapanese.pdf"
+        }
+      ],
+      "indexed": "2026-12-16"
+    },
+    {
+      "id": "nagano-city-26-rolling",
+      "employer": "Nagano City",
+      "japanese": "長野市",
+      "prefecture": "Nagano",
+      "status": "Registration",
+      "cycle": "FY2026 rolling pool",
+      "start": null,
+      "deadline": null,
+      "pay": "¥2,460/hour (FY2026 reference)",
+      "compatibility": "Unknown",
+      "details": "Official hourly elementary ALT notice dated Jan 22, 2026; initial deadline Feb 2, 2026, but ongoing applications accepted for possible monthly/hourly vacancies. Prior term Apr 2026–Mar 2027; no confirmed FY2027/August start. Generally up to four hours per visit, 1–5 days/week, possible weeks without work; workers’ compensation only, no social or employment insurance. Degree-equivalent education, native-level English, language education experience, conversational Japanese, ordinary driving license and private car. Apply in person, by post or email; document screening and interview. Public BOE contact 026-224-5081, gakukyou@city.nagano.lg.jp. Official form links listed, direct retrieval unavailable.",
+      "sources": [
+        {
+          "label": "Official notice",
+          "url": "https://www.city.nagano.nagano.jp/n601000/contents/p006083.html"
+        },
+        {
+          "label": "Entry form Word",
+          "url": "https://www.city.nagano.nagano.jp/documents/22562/entrysheetword.docx"
+        },
+        {
+          "label": "Entry form PDF",
+          "url": "https://www.city.nagano.nagano.jp/documents/22562/entrysheetpdf.pdf"
         }
       ],
       "indexed": "2026-12-16"
