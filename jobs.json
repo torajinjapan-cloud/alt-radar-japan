@@ -1,0 +1,702 @@
+{
+  "asOf": "2026-12-16",
+  "coverage": "Imported from the existing ALT Radar research index; no fresh live link verification in this migration. Some source excerpts or prior-cycle pay only. Nationwide coverage incomplete; no confirmed August 2027 start.",
+  "records": [
+    {
+      "id": "niigata-27",
+      "employer": "Niigata City",
+      "japanese": "新潟市",
+      "prefecture": "Niigata",
+      "status": "Upcoming / verify",
+      "cycle": "FY2027",
+      "start": "2027-04-01",
+      "deadline": "2027-01-22",
+      "pay": "Unverified",
+      "compatibility": "Earlier than Aug 2027",
+      "details": "Reported application Dec 23–Jan 22. Part-time ALT; Japanese school English teaching experience. Current indexed official notice includes bilingual guidelines and application forms, but cached page showed prior cycle. Confirm terms. 025-226-3257 (prior cached page).",
+      "sources": [
+        {
+          "label": "Official notice and documents",
+          "url": "https://www.city.niigata.lg.jp/kosodate/gakko/oshirase/20200821saiyousenkou.html"
+        },
+        {
+          "label": "Secondary summary",
+          "url": "https://koumuinjob.jp/jobs/2b4b5ff1ddb4f9f99aa539a7"
+        },
+        {
+          "label": "Hiring calendar",
+          "url": "https://altpayjapan.com/guides/hiring-calendar"
+        }
+      ],
+      "indexed": "2026-12-16"
+    },
+    {
+      "id": "nagano-26",
+      "employer": "Nagano Prefecture",
+      "japanese": "長野県",
+      "prefecture": "Nagano",
+      "status": "Historical",
+      "cycle": "FY2026",
+      "start": null,
+      "deadline": null,
+      "pay": "Unverified",
+      "compatibility": "Historical",
+      "details": "Previous cycle started August 1, 2026. Monitor 2027 summer recruitment; no new vacancy confirmed. Prior application route for experienced ALTs.",
+      "sources": [
+        {
+          "label": "Prior recruitment PDF",
+          "url": "https://www.pref.nagano.lg.jp/kyoiku/kyogaku/koko/documents/boshuannaijapanese2026.pdf"
+        }
+      ],
+      "indexed": "2026-12-16"
+    },
+    {
+      "id": "ebetsu-27",
+      "employer": "Ebetsu City",
+      "japanese": "江別市",
+      "prefecture": "Hokkaido",
+      "status": "Open",
+      "cycle": "FY2027",
+      "start": "2027-04-01",
+      "deadline": "2027-01-15",
+      "pay": "¥309,700/month",
+      "compatibility": "Earlier than Aug 2027",
+      "details": "Applications Dec 16–Jan 15 (arrival). ES/JHS, no bonus, conditional renewal, degree, native/equivalent English, work authorization, conversational Japanese; driving license not required but independent travel required. Photo résumé by mail or in person. Annual base ¥3,716,400 if 12 months paid. 011-381-1058. Hello Work 01232-02483961.",
+      "sources": [
+        {
+          "label": "Official notice and bilingual PDFs",
+          "url": "https://www.city.ebetsu.hokkaido.jp/soshiki/gakkoukyouikuka/71303.html"
+        },
+        {
+          "label": "Official Hello Work",
+          "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=dispDetailBtn&kJKbn=1&kJNo=0123202483961&screenId=GECA110010"
+        },
+        {
+          "label": "Indeed duplicate",
+          "url": "https://jp.indeed.com/viewjob?jk=105b221f32303ace"
+        }
+      ],
+      "indexed": "2026-12-16"
+    },
+    {
+      "id": "fujiidera-27",
+      "employer": "Fujiidera City",
+      "japanese": "藤井寺市",
+      "prefecture": "Osaka",
+      "status": "Upcoming",
+      "cycle": "FY2027",
+      "start": "2027-04-01",
+      "deadline": "2027-01-08",
+      "pay": "FY2026 reference ¥325,000/month",
+      "compatibility": "Earlier than Aug 2027",
+      "details": "Dec 21–Jan 8, weekdays 09:00–17:30. FY2027 salary not confirmed; ES/JHS experience preferred. 072-939-1402. Start cycle should be confirmed in original notice.",
+      "sources": [
+        {
+          "label": "Official notice",
+          "url": "https://www.city.fujiidera.lg.jp/soshiki/kyoikuiinkai/gakkokyoiku/bosyu/15702.html"
+        },
+        {
+          "label": "Original PDF",
+          "url": "https://www.city.fujiidera.lg.jp/material/files/group/4/R9_bosyuuyoukou.pdf"
+        }
+      ],
+      "indexed": "2026-12-16"
+    },
+    {
+      "id": "tochigi-27",
+      "employer": "Tochigi City",
+      "japanese": "栃木市",
+      "prefecture": "Tochigi",
+      "status": "Open",
+      "cycle": "FY2027",
+      "start": "2027-04-01",
+      "deadline": "2027-01-08",
+      "pay": "¥290,000/month",
+      "compatibility": "Earlier than Aug 2027",
+      "details": "Contract through Mar 31, 2028; salary subject to budget. Annual base ¥3,480,000 if 12 months paid. ES/JHS and preschool support, materials, school events, international education, teacher training. Residence status and commute/relocation required. Deadline arrival; screening Jan 12, interview Jan 23.",
+      "sources": [
+        {
+          "label": "Official bilingual notice and forms",
+          "url": "https://www.city.tochigi.lg.jp/site/kosodatekyouiku/95399.html"
+        }
+      ],
+      "indexed": "2026-12-16"
+    },
+    {
+      "id": "nagareyama-27",
+      "employer": "Nagareyama City",
+      "japanese": "流山市",
+      "prefecture": "Chiba",
+      "status": "Open",
+      "cycle": "FY2027",
+      "start": "2027-04-01",
+      "deadline": "2026-12-18",
+      "pay": "FY2026 reference ¥328,800/month",
+      "compatibility": "Earlier than Aug 2027",
+      "details": "Contract through Mar 31, 2028; 35h/week excluding specified closure periods. FY2027 pay unconfirmed. ES/JHS, degree, foreign nationality, conversational Japanese, social insurance, conditional renewal. Japanese photo application, English CV, residence card, diploma/credentials, essay. Screening by Jan 8; interview/mock lesson Jan 25. 04-7150-6105.",
+      "sources": [
+        {
+          "label": "Official notice and forms",
+          "url": "https://www.city.nagareyama.chiba.jp/section/1010073/1010076/1010079/1010091.html"
+        },
+        {
+          "label": "Original bilingual PDF",
+          "url": "https://www.city.nagareyama.chiba.jp/_res/projects/default_project/_page_/001/010/091/r9alt.pdf"
+        }
+      ],
+      "indexed": "2026-12-16"
+    },
+    {
+      "id": "ginowan-27",
+      "employer": "Ginowan City",
+      "japanese": "宜野湾市",
+      "prefecture": "Okinawa",
+      "status": "Open",
+      "cycle": "FY2027",
+      "start": null,
+      "deadline": "2027-01-06",
+      "pay": "Unverified",
+      "compatibility": "Unknown",
+      "details": "Applications Dec 11–Jan 6 weekdays 09:00–16:00. Part-time ES/JHS ALT; degree/equivalent, English proficiency, Instructor or unrestricted work status. Foreign and Japanese applicants accepted. Application form, signed pledge, other guideline documents.",
+      "sources": [
+        {
+          "label": "Official notice and forms",
+          "url": "https://www.city.ginowan.lg.jp/soshiki/kyoiku/2/4/1/2/21120.html"
+        },
+        {
+          "label": "Japanese guidelines PDF",
+          "url": "https://www.city.ginowan.lg.jp/material/files/group/53/R9GuidelineJapanese.pdf"
+        }
+      ],
+      "indexed": "2026-12-16"
+    },
+    {
+      "id": "ginowan-26-replacement",
+      "employer": "Ginowan City",
+      "japanese": "宜野湾市",
+      "prefecture": "Okinawa",
+      "status": "Verify",
+      "cycle": "FY2026 replacement",
+      "start": null,
+      "deadline": null,
+      "pay": "Unverified",
+      "compatibility": "Unknown",
+      "details": "Separate FY2026 replacement notice dated Dec 3; status and contract unverified. Do not merge with FY2027 annual recruitment.",
+      "sources": [
+        {
+          "label": "Official replacement notice",
+          "url": "https://www.city.ginowan.lg.jp/shisei/jinji/4/5661.html"
+        }
+      ],
+      "indexed": "2026-12-16"
+    },
+    {
+      "id": "yamaguchi-27",
+      "employer": "Yamaguchi City",
+      "japanese": "山口市",
+      "prefecture": "Yamaguchi",
+      "status": "Verify",
+      "cycle": "FY2027",
+      "start": "2027-04-01",
+      "deadline": null,
+      "pay": "Unverified",
+      "compatibility": "Earlier than Aug 2027",
+      "details": "April start conflicts with August target; deadline and other conditions not extracted.",
+      "sources": [
+        {
+          "label": "Official notice",
+          "url": "https://www.city.yamaguchi.lg.jp/site/kaikeinend/202475.html"
+        }
+      ],
+      "indexed": "2026-12-16"
+    },
+    {
+      "id": "miyakonojo-27",
+      "employer": "Miyakonojo City",
+      "japanese": "都城市",
+      "prefecture": "Miyazaki",
+      "status": "Open",
+      "cycle": "FY2027",
+      "start": null,
+      "deadline": "2026-12-21",
+      "pay": "¥2,630/hour (planned)",
+      "compatibility": "Unknown",
+      "details": "8:30–12:30, up to 20 hours/week, one to four ES/JHS; transport allowance if eligible, June/December bonuses. Local residence requirement. Bring résumé and residence card copy to BOE. Interview and mock lesson. 0986-23-9544. Start not confirmed.",
+      "sources": [
+        {
+          "label": "Official notice",
+          "url": "https://www.city.miyakonojo.miyazaki.jp/soshiki/59/90650.html"
+        }
+      ],
+      "indexed": "2026-12-16"
+    },
+    {
+      "id": "tajiri-27",
+      "employer": "Tajiri Town",
+      "japanese": "田尻町",
+      "prefecture": "Osaka",
+      "status": "Open",
+      "cycle": "FY2027",
+      "start": "2027-04-01",
+      "deadline": "2026-12-25",
+      "pay": "¥297,211/month",
+      "compatibility": "Earlier than Aug 2027",
+      "details": "Contract to Mar 31, 2028; annual base ¥3,566,532, listed bonus 4.7 months subject to eligibility/proration; transportation, renewal possible. ES/JHS and preschool. Native English and university education.",
+      "sources": [
+        {
+          "label": "Official recruitment notice",
+          "url": "https://www.town.tajiri.osaka.jp/kakukanojoho/kyoikuiinkai/kyouikukannrika/5/1/5767.html"
+        },
+        {
+          "label": "Secondary details",
+          "url": "https://koumuinjob.jp/jobs/714150184fe0c0ce1a6c317d"
+        }
+      ],
+      "indexed": "2026-12-16"
+    },
+    {
+      "id": "tsu-27",
+      "employer": "Tsu City",
+      "japanese": "津市",
+      "prefecture": "Mie",
+      "status": "Verify",
+      "cycle": "FY2027",
+      "start": null,
+      "deadline": "2026-12-28",
+      "pay": "¥2,465/hour",
+      "compatibility": "Unknown",
+      "details": "About five days/week, team teaching, materials, plans and English events. Tsu BOE. 2027 advertisement references FY2026 Japanese guideline; verify contract dates. Hello Work 24030-16145961.",
+      "sources": [
+        {
+          "label": "Hello Work mirror",
+          "url": "https://hello-work.info/job/2403016145961/"
+        }
+      ],
+      "indexed": "2026-12-16"
+    },
+    {
+      "id": "shinhidaka-27",
+      "employer": "Shinhidaka Town",
+      "japanese": "新ひだか町",
+      "prefecture": "Hokkaido",
+      "status": "Open",
+      "cycle": "FY2027",
+      "start": "2027-04-01",
+      "deadline": "2027-01-31",
+      "pay": "¥293,800/month",
+      "compatibility": "Earlier than Aug 2027",
+      "details": "Full-time replacement, contract through Mar 31, 2028; referral deadline, may close early. Annual base ¥3,525,600 if 12 months paid. ES/JHS, speech instruction, plans, exchange; non-Japanese nationality, English native/second native, conversational Japanese desired. Conditional renewal. Hello Work 01161-01095861.",
+      "sources": [
+        {
+          "label": "Official Hello Work",
+          "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=dispDetailBtn&kJKbn=1&kJNo=01161-01095861&screenId=GECA110010"
+        },
+        {
+          "label": "Mirror",
+          "url": "https://job.goo.to/jobs/01161-01095861"
+        }
+      ],
+      "indexed": "2026-12-16"
+    },
+    {
+      "id": "sakura-tochigi-27",
+      "employer": "Sakura City",
+      "japanese": "さくら市",
+      "prefecture": "Tochigi",
+      "status": "Open",
+      "cycle": "FY2027",
+      "start": "2027-04-01",
+      "deadline": "2026-12-25",
+      "pay": "¥15,892–19,261/day",
+      "compatibility": "Earlier than Aug 2027",
+      "details": "About 8 hires; deadline 17:00. 7h/day; ES/JHS/preschool, degree/equivalent, native English, some Japanese, work status, ordinary driver license. Mail/bring designated résumé, medical exam after selection.",
+      "sources": [
+        {
+          "label": "Official notice and forms",
+          "url": "https://www.city.tochigi-sakura.lg.jp/education/000037/000225/p004864.html"
+        }
+      ],
+      "indexed": "2026-12-16"
+    },
+    {
+      "id": "higashimiyoshi-27",
+      "employer": "Higashimiyoshi Town",
+      "japanese": "東みよし町",
+      "prefecture": "Tokushima",
+      "status": "Registration",
+      "cycle": "FY2027",
+      "start": "2027-04-01",
+      "deadline": "2026-12-18",
+      "pay": "Unverified",
+      "compatibility": "Earlier than Aug 2027",
+      "details": "Priority selection through Dec 18; municipal full-time ALT listed, April 2027–March 2028. Confirm pay and qualification in guideline.",
+      "sources": [
+        {
+          "label": "Official registration notice",
+          "url": "https://www.town.higashimiyoshi.lg.jp/docs/2494968.html"
+        }
+      ],
+      "indexed": "2026-12-16"
+    },
+    {
+      "id": "urasoe-27",
+      "employer": "Urasoe City",
+      "japanese": "浦添市",
+      "prefecture": "Okinawa",
+      "status": "Open",
+      "cycle": "FY2027",
+      "start": null,
+      "deadline": "2026-12-16",
+      "pay": "Unverified",
+      "compatibility": "Unknown",
+      "details": "16 AET positions; deadline today, time unverified. Photo application, degree certificate, license copy requested (confirm if mandatory), passport and residence card; bilingual requirements.",
+      "sources": [
+        {
+          "label": "Official bilingual notice and forms",
+          "url": "https://cms.city.urasoe.lg.jp/doc/2026111800054/"
+        }
+      ],
+      "indexed": "2026-12-16"
+    },
+    {
+      "id": "kitanakagusuku-27",
+      "employer": "Kitanakagusuku Village",
+      "japanese": "北中城村",
+      "prefecture": "Okinawa",
+      "status": "Registration",
+      "cycle": "FY2027",
+      "start": "2027-04-01",
+      "deadline": "2026-12-25",
+      "pay": "Unverified",
+      "compatibility": "Earlier than Aug 2027",
+      "details": "Registration deadline postmark. April 2027–March 2028. ALT inclusion reported by specialist index; verify attached role list.",
+      "sources": [
+        {
+          "label": "Official registration and forms",
+          "url": "https://www.vill.kitanakagusuku.lg.jp/topics/3063.html"
+        }
+      ],
+      "indexed": "2026-12-16"
+    },
+    {
+      "id": "yamanakako-27",
+      "employer": "Yamanakako Village",
+      "japanese": "山中湖村",
+      "prefecture": "Yamanashi",
+      "status": "Registration",
+      "cycle": "FY2027",
+      "start": "2027-04-01",
+      "deadline": "2026-12-18",
+      "pay": "Unverified",
+      "compatibility": "Earlier than Aug 2027",
+      "details": "April 2027–March 2028. ALT inclusion reported by specialist index; verify attached role list.",
+      "sources": [
+        {
+          "label": "Official registration and forms",
+          "url": "https://www.vill.yamanakako.lg.jp/info/1641"
+        }
+      ],
+      "indexed": "2026-12-16"
+    },
+    {
+      "id": "kijimadaira-27",
+      "employer": "Kijimadaira Village",
+      "japanese": "木島平村",
+      "prefecture": "Nagano",
+      "status": "Eligibility concern",
+      "cycle": "FY2027",
+      "start": "2027-04-01",
+      "deadline": "2026-12-25",
+      "pay": "¥280,000+/month (secondary)",
+      "compatibility": "Earlier than Aug 2027",
+      "details": "Secondary listing says Japanese nationality required; confirm original notice. Driver license, ES/JHS experience, village/neighbor residency by April 1. Part-time JHS, one position. Deadline 17:00.",
+      "sources": [
+        {
+          "label": "Official notice",
+          "url": "https://shisetsu.kijimadaira.jp/articles/2026112600011/"
+        },
+        {
+          "label": "Secondary requirements",
+          "url": "https://koumuinjob.jp/jobs/e4ca15fa00fa8bf5510ec6b8"
+        }
+      ],
+      "indexed": "2026-12-16"
+    },
+    {
+      "id": "iida-27",
+      "employer": "Iida City",
+      "japanese": "飯田市",
+      "prefecture": "Nagano",
+      "status": "Closed",
+      "cycle": "FY2027",
+      "start": "2027-04-01",
+      "deadline": "2026-11-27",
+      "pay": "Unverified",
+      "compatibility": "Earlier than Aug 2027",
+      "details": "ES/JHS; April 2027–March 2028. Native/equivalent English, conditional renewal. Hello Work 20050-06936361.",
+      "sources": [
+        {
+          "label": "Official Hello Work",
+          "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=dispDetailBtn&kJKbn=1&kJNo=20050-06936361&screenId=GECA110010"
+        }
+      ],
+      "indexed": "2026-12-16"
+    },
+    {
+      "id": "tokyo-27",
+      "employer": "Tokyo Metropolitan BOE",
+      "japanese": "東京都教育委員会",
+      "prefecture": "Tokyo",
+      "status": "Closed",
+      "cycle": "FY2027",
+      "start": "2027-04-01",
+      "deadline": "2026-11-20",
+      "pay": "¥5,820/hour (secondary)",
+      "compatibility": "Earlier than Aug 2027",
+      "details": "Part-time ALT. Deadline 17:00. Jobs in Japan duplicate merged.",
+      "sources": [
+        {
+          "label": "Official notice",
+          "url": "https://www.kyoiku.metro.tokyo.lg.jp/ja/recruitment/teacher/recruit_alt_r9_.html"
+        },
+        {
+          "label": "Jobs in Japan",
+          "url": "https://jobsinjapan.com/jobs/15070/direct-hire-alt-for-tokyo-board-of-education-5-820-yen-hour-2027-school-year/"
+        }
+      ],
+      "indexed": "2026-12-16"
+    },
+    {
+      "id": "kanuma-27",
+      "employer": "Kanuma City",
+      "japanese": "鹿沼市",
+      "prefecture": "Tochigi",
+      "status": "Closed",
+      "cycle": "FY2027",
+      "start": null,
+      "deadline": "2026-12-07",
+      "pay": "Unverified",
+      "compatibility": "Unknown",
+      "details": "Historical for next recruitment cycle; details not extracted.",
+      "sources": [
+        {
+          "label": "Official notice",
+          "url": "https://www.city.kanuma.tochigi.jp/0667/info-0000011667-0.html"
+        }
+      ],
+      "indexed": "2026-12-16"
+    },
+    {
+      "id": "wako-27",
+      "employer": "Wako City",
+      "japanese": "和光市",
+      "prefecture": "Saitama",
+      "status": "Closed",
+      "cycle": "FY2027",
+      "start": null,
+      "deadline": "2026-11-25",
+      "pay": "¥16,340/day (reported)",
+      "compatibility": "Unknown",
+      "details": "FY2027 ES/JHS, 7.5h/day reported. Monitor next cycle.",
+      "sources": [
+        {
+          "label": "Original PDF",
+          "url": "https://www.city.wako.lg.jp/_res/projects/default_project/_page_/001/009/528/202610266-1.pdf"
+        },
+        {
+          "label": "Secondary summary",
+          "url": "https://koumuinjob.jp/jobs/2a4abfea8e713577549e6a72"
+        }
+      ],
+      "indexed": "2026-12-16"
+    },
+    {
+      "id": "utsunomiya-26",
+      "employer": "Utsunomiya City",
+      "japanese": "宇都宮市",
+      "prefecture": "Tochigi",
+      "status": "Historical",
+      "cycle": "FY2026",
+      "start": null,
+      "deadline": null,
+      "pay": "Unverified",
+      "compatibility": "Historical",
+      "details": "FY2026 GaijinPot direct-hire municipal employer listing expired. Monitor next cycle.",
+      "sources": [
+        {
+          "label": "Employer advertisement on GaijinPot",
+          "url": "https://jobs.gaijinpot.com/en/job/157533/details/education-teaching/public-school-alt-utsunomiya-direct-hire"
+        }
+      ],
+      "indexed": "2026-12-16"
+    },
+    {
+      "id": "toyokawa-27",
+      "employer": "Toyokawa City",
+      "japanese": "豊川市",
+      "prefecture": "Aichi",
+      "status": "Verify",
+      "cycle": "FY2027",
+      "start": "2027-04-01",
+      "deadline": null,
+      "pay": "Unverified",
+      "compatibility": "Earlier than Aug 2027",
+      "details": "AET notice; own car required, English-speaking background and overseas cultural familiarity. Deadline/status unverified.",
+      "sources": [
+        {
+          "label": "Official notice",
+          "url": "https://www.city.toyokawa.lg.jp/soshiki/kyoikuiinkai/gakokyoiku/2/2/9/31804.html"
+        }
+      ],
+      "indexed": "2026-12-16"
+    },
+    {
+      "id": "sakura-chiba-27",
+      "employer": "Sakura City",
+      "japanese": "佐倉市",
+      "prefecture": "Chiba",
+      "status": "Verify",
+      "cycle": "FY2027",
+      "start": null,
+      "deadline": null,
+      "pay": "Unverified",
+      "compatibility": "Unknown",
+      "details": "Distinct from さくら市 in Tochigi. Deadline, pay, start and status not yet verified.",
+      "sources": [
+        {
+          "label": "Official notice and PDF",
+          "url": "https://www.city.sakura.lg.jp/soshiki/shidoka/oshirase/19880.html"
+        }
+      ],
+      "indexed": "2026-12-16"
+    },
+    {
+      "id": "sayama-27",
+      "employer": "Sayama City",
+      "japanese": "狭山市",
+      "prefecture": "Saitama",
+      "status": "Registration",
+      "cycle": "Cycle to confirm",
+      "start": null,
+      "deadline": null,
+      "pay": "Unverified",
+      "compatibility": "Unknown",
+      "details": "Registration, not guaranteed job. Indexed FY2027 vs cached FY2026 conflict. ES/JHS and English promotion projects; prior ALT experience preferred. Call 04-2956-2299 before emailing résumé; screening/interview.",
+      "sources": [
+        {
+          "label": "Official registration notice",
+          "url": "https://www.city.sayama.saitama.jp/kosodate/boshu/sonota/alt.html"
+        }
+      ],
+      "indexed": "2026-12-16"
+    },
+    {
+      "id": "ichikawa-26",
+      "employer": "Ichikawa City",
+      "japanese": "市川市",
+      "prefecture": "Chiba",
+      "status": "Closed",
+      "cycle": "FY2026 replacement",
+      "start": "2027-01-04",
+      "deadline": "2026-12-08",
+      "pay": "Unverified",
+      "compatibility": "Earlier than Aug 2027",
+      "details": "Deadline Dec 8 at 17:00. Dec 9–11 were selection dates, not application dates.",
+      "sources": [
+        {
+          "label": "Official notice",
+          "url": "https://www.city.ichikawa.lg.jp/page/67392.html"
+        }
+      ],
+      "indexed": "2026-12-16"
+    },
+    {
+      "id": "tsukuba-27",
+      "employer": "Tsukuba City",
+      "japanese": "つくば市",
+      "prefecture": "Ibaraki",
+      "status": "Closed",
+      "cycle": "FY2027",
+      "start": null,
+      "deadline": null,
+      "pay": "Unverified",
+      "compatibility": "Unknown",
+      "details": "Application closed; other details not extracted.",
+      "sources": [
+        {
+          "label": "Official notice",
+          "url": "https://www.city.tsukuba.lg.jp/soshikikarasagasu/kyoikukyokukyoikusomuka/gyomuannai/syokuinbosyu/12767.html"
+        }
+      ],
+      "indexed": "2026-12-16"
+    },
+    {
+      "id": "warabi-27",
+      "employer": "Warabi City",
+      "japanese": "蕨市",
+      "prefecture": "Saitama",
+      "status": "Closed",
+      "cycle": "FY2027",
+      "start": "2027-04-01",
+      "deadline": "2026-12-15",
+      "pay": "¥14,510/day",
+      "compatibility": "Earlier than Aug 2027",
+      "details": "Deadline postmark. Contract through Mar 31, 2028; 190 days at 7.5h/day; base ¥2,756,900 before bonus, transport and social insurance.",
+      "sources": [
+        {
+          "label": "Official bilingual notice",
+          "url": "https://www.city.warabi.saitama.jp/shisei/jinji/joho/1011154/shokuin/1013399.html"
+        }
+      ],
+      "indexed": "2026-12-16"
+    },
+    {
+      "id": "matsusaka-27",
+      "employer": "Matsusaka City",
+      "japanese": "松阪市",
+      "prefecture": "Mie",
+      "status": "Verify",
+      "cycle": "FY2027",
+      "start": "2027-04-01",
+      "deadline": "2027-01-07",
+      "pay": "Unverified",
+      "compatibility": "Earlier than Aug 2027",
+      "details": "Elementary ALT, Dec 7–Jan 7 and April start reported by specialist indexes; original notice and pay not retrieved.",
+      "sources": [
+        {
+          "label": "ALT Direct employer record",
+          "url": "https://alt-direct.com/boe/matsusaka-mie"
+        },
+        {
+          "label": "Hiring calendar",
+          "url": "https://altpayjapan.com/guides/hiring-calendar"
+        }
+      ],
+      "indexed": "2026-12-16"
+    },
+    {
+      "id": "maebashi-27",
+      "employer": "Maebashi City",
+      "japanese": "前橋市",
+      "prefecture": "Gunma",
+      "status": "Closed",
+      "cycle": "FY2027",
+      "start": "2027-04-01",
+      "deadline": "2026-12-11",
+      "pay": "FY2026 reference ¥321,400/month",
+      "compatibility": "Earlier than Aug 2027",
+      "details": "April 2027–March 2028, 35h/week; ES/JHS/HS materials and test support. 027-898-5864. FY2027 original not retrieved.",
+      "sources": [
+        {
+          "label": "FY2027 secondary summary",
+          "url": "https://koumuinjob.jp/jobs/32c91384fd1e29fe96b6299e"
+        },
+        {
+          "label": "Prior FY2026 official PDF",
+          "url": "https://www.city.maebashi.gunma.jp/material/files/group/95/ShikiBoshuJapanese.pdf"
+        }
+      ],
+      "indexed": "2026-12-16"
+    }
+  ]
+}
