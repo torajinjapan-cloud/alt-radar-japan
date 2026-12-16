@@ -1,0 +1,1018 @@
+{
+  "asOf": "2026-12-16",
+  "coverage": "Initial research: all 47 prefectures indexed via MEXT directory, selected prefectural guidance reviewed, two municipal FY2027 notices indexed (same city), other precedent and framework records identified. Not an exhaustive crawl of municipal sites, and no August 2027 appointment confirmed. Current Munakata attachments not retrievable; exact terms must be confirmed. Directory links may be stale.",
+  "nationalSources": [
+    {
+      "label": "MEXT guidance and external professionals",
+      "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/1326555.htm"
+    },
+    {
+      "label": "MEXT licensing contacts (47 prefectures)",
+      "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+    },
+    {
+      "label": "MEXT historical teacher recruitment selections",
+      "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_00014.html"
+    },
+    {
+      "label": "MEXT precedents and FAQ",
+      "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/jirei/index.html"
+    },
+    {
+      "label": "Education Personnel Certification Act",
+      "url": "https://laws.e-gov.go.jp/law/324AC0000000147"
+    }
+  ],
+  "prefectures": [
+    {
+      "id": "hokkaido",
+      "prefecture": "Hokkaido",
+      "japanese": "北海道",
+      "phone": "011-204-5718",
+      "review": "Recommendation framework verified",
+      "details": "FY2026 instructions invite prospective municipal BOEs and private employers to recommend candidates. Prefectural-school employment explicitly requires special teacher recruitment selection; municipal/public appointment rules must be verified individually.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/ksi/menkyo/121478.html"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "aomori",
+      "prefecture": "Aomori",
+      "japanese": "青森県",
+      "phone": "017-734-9893",
+      "review": "Directory only",
+      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-kyoin/menkyosinsei.html"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "iwate",
+      "prefecture": "Iwate",
+      "japanese": "岩手県",
+      "phone": "019-629-6124",
+      "review": "Directory only",
+      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://www.pref.iwate.jp/kyouikubunka/kyouiku/kyoushokuin/kyouin/1062992.html"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "miyagi",
+      "prefecture": "Miyagi",
+      "japanese": "宮城県",
+      "phone": "022-211-3639",
+      "review": "Directory only",
+      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://www.pref.miyagi.jp/soshiki/ky-teacher/menkyo1.html"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "akita",
+      "prefecture": "Akita",
+      "japanese": "秋田県",
+      "phone": "018-860-5141",
+      "review": "Directory only",
+      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://www.pref.akita.lg.jp/pages/archive/67396"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "yamagata",
+      "prefecture": "Yamagata",
+      "japanese": "山形県",
+      "phone": "023-630-2438",
+      "review": "Directory only",
+      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://www.pref.yamagata.jp/700026/bunkyo/kyoiku/kyoin/menkyo/tokubetsu-menkyo.html"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "fukushima",
+      "prefecture": "Fukushima",
+      "japanese": "福島県",
+      "phone": "024-521-7796",
+      "review": "Directory only",
+      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://www.pref.fukushima.lg.jp/sec/70056a/gimukyoiku46.html"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "ibaraki",
+      "prefecture": "Ibaraki",
+      "japanese": "茨城県",
+      "phone": "029-301-5286",
+      "review": "Directory only",
+      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://kyoiku.pref.ibaraki.jp/about/license/license-guide/"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "tochigi",
+      "prefecture": "Tochigi",
+      "japanese": "栃木県",
+      "phone": "028-623-3391",
+      "review": "Directory only",
+      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://www.pref.tochigi.lg.jp/m03/education/kyouikuzenpan/kyoushokuin/kyouinmenkyo-tebiki.html"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "gunma",
+      "prefecture": "Gunma",
+      "japanese": "群馬県",
+      "phone": "027-226-4601",
+      "review": "Exam-linked public selection",
+      "details": "Official page links public-school social-experience special selection to teacher recruitment examination; independent employer recommendation framework exists but no separate matching vacancy established.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://www.pref.gunma.jp/site/kyouiku/4736.html"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "saitama",
+      "prefecture": "Saitama",
+      "japanese": "埼玉県",
+      "phone": "048-830-6674",
+      "review": "ALT precedent verified",
+      "details": "Prefecture explicitly identifies ES/JHS/HS foreign-language special licenses awarded based on ALT service of at least one term; public and private award history. Employer recommendation; awards March 31 and September 30 under posted schedule. Separate standard recruitment exam option exists. No specific compatible vacancy identified.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://www.pref.saitama.lg.jp/f2210/kyouin-menkyo-tokumen.html"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "chiba",
+      "prefecture": "Chiba",
+      "japanese": "千葉県",
+      "phone": "043-223-4046",
+      "review": "Directory only",
+      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://www.pref.chiba.lg.jp/kyouiku/syokuin/menkyo/tokumen.html"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "tokyo",
+      "prefecture": "Tokyo",
+      "japanese": "東京都",
+      "phone": "03-5320-6788",
+      "review": "Official indexed lead",
+      "details": "Official licensing page confirms school-level and subject-specific special licenses; direct English appointment not established.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://www.kyoiku.metro.tokyo.lg.jp/ja/staff/kyoinsenko/m_tokubetsu"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "kanagawa",
+      "prefecture": "Kanagawa",
+      "japanese": "神奈川県",
+      "phone": "045-210-8140",
+      "review": "Directory only",
+      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://www.pref.kanagawa.jp/docs/pi7/menkyo/tokubetsu.html"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "niigata",
+      "prefecture": "Niigata",
+      "japanese": "新潟県",
+      "phone": "025-280-5629",
+      "review": "Recommendation framework verified",
+      "details": "Nomination through prospective employer; posted 2022 schedule: application by end of August, assessment in October, award in December. Confirm current dates and whether expedited awards or August appointments exist.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://www.pref.niigata.lg.jp/sec/gimukyoiku/tokubetumennkyojyou.html"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "toyama",
+      "prefecture": "Toyama",
+      "japanese": "富山県",
+      "phone": "076-444-3439",
+      "review": "Official indexed lead",
+      "details": "Special license page found in search index; direct retrieval unavailable. Employer requirements and appointment practice not yet individually assessed.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://www.pref.toyama.lg.jp/3001/kurashi/kyouiku/gakkou/kyouin/tokubetsu.html"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "ishikawa",
+      "prefecture": "Ishikawa",
+      "japanese": "石川県",
+      "phone": "076-225-1819",
+      "review": "Recommendation framework verified",
+      "details": "Official procedure requires employer nomination and 教育職員検定, not personal application. This does not establish a public appointment without the regular recruitment exam; no independently verified direct recruitment opportunity identified.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://www.pref.ishikawa.lg.jp/kyoiku/kyousyoku/tokubetumenkyo.html"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "fukui",
+      "prefecture": "Fukui",
+      "japanese": "福井県",
+      "phone": "0776-20-0565",
+      "review": "Recommendation framework verified",
+      "details": "Official application page requires individual review and prospective employer nomination; advance consultation. No confirmed English appointment route.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://www.pref.fukui.lg.jp/doc/gakushin/top2.html"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "yamanashi",
+      "prefecture": "Yamanashi",
+      "japanese": "山梨県",
+      "phone": "055-223-1755",
+      "review": "Directory only",
+      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://www.pref.yamanashi.jp/gimukyo/menkyo/tokubetumenkyo.html"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "nagano",
+      "prefecture": "Nagano",
+      "japanese": "長野県",
+      "phone": "026-235-7429",
+      "review": "Directory only",
+      "details": "MEXT points to official application forms. Appointment pathway, English eligibility, timing and exam requirement not assessed.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://www.pref.nagano.lg.jp/kyoiku/koko/kyoshokuin/menkyo/menkyo/juyo.html"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "gifu",
+      "prefecture": "Gifu",
+      "japanese": "岐阜県",
+      "phone": "058-272-8742",
+      "review": "Recommendation framework verified",
+      "details": "Official licensing page and FY2025 high-school specialist selection reference. Do not equate an exam-based selection with direct appointment.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://www.pref.gifu.lg.jp/page/376270.html"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "shizuoka",
+      "prefecture": "Shizuoka",
+      "japanese": "静岡県",
+      "phone": "054-221-2758",
+      "review": "English precedent indexed",
+      "details": "MEXT case directory lists English special-license teachers at Hamamatsu Gakuin Kosei JHS/HS; individual appointment and qualification details not verified.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://www.pref.shizuoka.jp/kodomokyoiku/school/kyoiku/1003764/1003873/1031795.html"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "aichi",
+      "prefecture": "Aichi",
+      "japanese": "愛知県",
+      "phone": "052-954-6772",
+      "review": "Recommendation framework verified",
+      "details": "Official licensing page describes employer nomination and educational personnel assessment (documents, interview when required). Ordinary-license requirement in conventional teacher examination is distinct. Direct recruitment unverified.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://www.pref.aichi.jp/site/kyoinmenkyo/tokubetumenkyo.html"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "mie",
+      "prefecture": "Mie",
+      "japanese": "三重県",
+      "phone": "059-224-2959",
+      "review": "Directory only",
+      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://www.pref.mie.lg.jp/SHINGIKAI/0094.htm"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "shiga",
+      "prefecture": "Shiga",
+      "japanese": "滋賀県",
+      "phone": "077-528-4531",
+      "review": "Directory only",
+      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://www.pref.shiga.lg.jp/edu/zinzisaiyou/menkyo/338655.html"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "kyoto",
+      "prefecture": "Kyoto",
+      "japanese": "京都府",
+      "phone": "075-414-5836",
+      "review": "Directory only",
+      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://www.kyoto-be.ne.jp/gakkyou/cms/?p=3156"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "osaka",
+      "prefecture": "Osaka",
+      "japanese": "大阪府",
+      "phone": "06-6944-6180",
+      "review": "Recommendation framework verified",
+      "details": "Official page describes prospective employer nomination and no personal applications; direct English recruitment unverified.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://www.pref.osaka.lg.jp/menkyo/o180100/0025744.html"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "hyogo",
+      "prefecture": "Hyogo",
+      "japanese": "兵庫県",
+      "phone": "078-362-3749",
+      "review": "Exam-linked public selection",
+      "details": "Kobe official English special-license recruitment is a distinct special selection for regular appointments, not evidence of a direct appointment outside recruitment selection. Separate temporary-license route is not 特別免許状.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://www2.hyogo-c.ed.jp/hpe/kyoshokuin/kyoinmenkyo/"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "nara",
+      "prefecture": "Nara",
+      "japanese": "奈良県",
+      "phone": "0742-27-9805",
+      "review": "Directory only",
+      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://www.pref.nara.jp/module/49833.htm#moduleid62898"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "wakayama",
+      "prefecture": "Wakayama",
+      "japanese": "和歌山県",
+      "phone": "073-441-3650",
+      "review": "Directory only",
+      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://www.pref.wakayama.lg.jp/prefg/500300/d00217750.html"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "tottori",
+      "prefecture": "Tottori",
+      "japanese": "鳥取県",
+      "phone": "0857-26-7510",
+      "review": "Directory only",
+      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://www.pref.tottori.lg.jp/310073.htm"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "shimane",
+      "prefecture": "Shimane",
+      "japanese": "島根県",
+      "phone": "0852-22-6606",
+      "review": "Directory only",
+      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://www.pref.shimane.lg.jp/admin/license/shikaku/kyoin_menkyo/menkyo-sinsei.html"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "okayama",
+      "prefecture": "Okayama",
+      "japanese": "岡山県",
+      "phone": "086-226-7579",
+      "review": "Directory only",
+      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://www.pref.okayama.jp/site/16/367031.html"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "hiroshima",
+      "prefecture": "Hiroshima",
+      "japanese": "広島県",
+      "phone": "082-513-4921",
+      "review": "Directory only",
+      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://www.pref.hiroshima.lg.jp/site/04file/04file-tokubetumenkyo.html"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "yamaguchi",
+      "prefecture": "Yamaguchi",
+      "japanese": "山口県",
+      "phone": "083-933-4550",
+      "review": "Exam-linked public selection",
+      "details": "Official page describes selection/appointment examinations for public-school special license routes; separate English route not established.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://www.pref.yamaguchi.lg.jp/soshiki/178/283680.html"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "tokushima",
+      "prefecture": "Tokushima",
+      "japanese": "徳島県",
+      "phone": "088-621-3128",
+      "review": "Directory only",
+      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://www.pref.tokushima.lg.jp/ippannokata/kyoiku/gakkokyoiku/2002031800114/"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "kagawa",
+      "prefecture": "Kagawa",
+      "japanese": "香川県",
+      "phone": "087-832-3744",
+      "review": "Directory only",
+      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://www.pref.kagawa.lg.jp/kenkyoui/gimukyoiku/saiyo/kyousyokuin/certificatekfvn.html"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "ehime",
+      "prefecture": "Ehime",
+      "japanese": "愛媛県",
+      "phone": "089-912-2941",
+      "review": "Directory only",
+      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://ehime-c.esnet.ed.jp/gimu/src/04menkyo/02shutoku/menkyo/tokubetumenkyojyou.html"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "kochi",
+      "prefecture": "Kochi",
+      "japanese": "高知県",
+      "phone": "088-821-4903",
+      "review": "Directory only",
+      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://www.pref.kochi.lg.jp/doc/2023073100185/"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "fukuoka",
+      "prefecture": "Fukuoka",
+      "japanese": "福岡県",
+      "phone": "092-643-3894",
+      "review": "Recommendation framework verified",
+      "details": "Official prefectural licensing page describes employer recommendation and advance consultation; see separate Munakata municipal records.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://www.pref.fukuoka.lg.jp/site/kyouiku/tokubetsu-menkyo.html"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "saga",
+      "prefecture": "Saga",
+      "japanese": "佐賀県",
+      "phone": "0952-25-7212",
+      "review": "Directory only",
+      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://www.pref.saga.lg.jp/kyouiku/kiji00387547/index.html"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "nagasaki",
+      "prefecture": "Nagasaki",
+      "japanese": "長崎県",
+      "phone": "095-894-3331",
+      "review": "Directory only",
+      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://www.pref.nagasaki.jp/object/shikaku-shiken-bosyu/shikaku-shiken/553745.html"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "kumamoto",
+      "prefecture": "Kumamoto",
+      "japanese": "熊本県",
+      "phone": "096-333-2691",
+      "review": "Directory only",
+      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://www.pref.kumamoto.jp/site/kyouiku/116808.html"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "oita",
+      "prefecture": "Oita",
+      "japanese": "大分県",
+      "phone": "097-506-5516",
+      "review": "Directory only",
+      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://www.pref.oita.jp/site/gakkokyoiku/tokubetumenkyo.html"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "miyazaki",
+      "prefecture": "Miyazaki",
+      "japanese": "宮崎県",
+      "phone": "0985-26-7240",
+      "review": "Directory only",
+      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://www.pref.miyazaki.lg.jp/ky-kyoshokuin/kyoikukosodate/kyoiku/tokubetsumenkyo.html"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "kagoshima",
+      "prefecture": "Kagoshima",
+      "japanese": "鹿児島県",
+      "phone": "099-286-5260",
+      "review": "Directory only",
+      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://www.pref.kagoshima.jp/ba03/kyoiku/saiyo/menkyo/tokubetumennkyo.html"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    },
+    {
+      "id": "okinawa",
+      "prefecture": "Okinawa",
+      "japanese": "沖縄県",
+      "phone": "098-866-2730",
+      "review": "Official indexed lead",
+      "details": "Official page describes school-based submission via municipal BOE and education office where relevant; public hiring route needs individual verification.",
+      "sources": [
+        {
+          "label": "Licensing authority / official guidance",
+          "url": "https://www.pref.okinawa.jp/kyoiku/edu/1008490/1008521/1034496.html"
+        },
+        {
+          "label": "MEXT contact directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        }
+      ]
+    }
+  ],
+  "records": [
+    {
+      "id": "munakata-fy27-grade1",
+      "employer": "Munakata City",
+      "japanese": "宗像市 小学校英語専科指導教員・英語指導助手（会計年度1級）",
+      "prefecture": "Fukuoka",
+      "category": "Separate municipal recruitment",
+      "status": "FY2027 notice indexed — verify",
+      "level": "Elementary",
+      "license": "特別免許状 if no ordinary license",
+      "exam": "Municipal recruitment; full current selection procedure not retrieved. Not the ordinary prefectural 教員採用試験 on the available evidence.",
+      "fit": "Strong lead; ≥2 years ALT experience is an explicit alternative criterion in the published municipal recruitment framework; confirm grade 1 details, driving, nationality, Japanese and license support.",
+      "timing": "FY2027 notice indexed Dec 2026; deadline and start not verified. August appointment must be negotiated or separately advertised.",
+      "contact": "Regional Education Liaison Office; 0940-36-1121 (city main)",
+      "details": "Do not assume the advertised combined specialist/assistant title guarantees independent teaching. Confirm appointment as 指導教員, endorsement by city and license award in advance.",
+      "sources": [
+        {
+          "label": "Official grade 1 FY2027 notice",
+          "url": "https://www.city.munakata.lg.jp/kiji00310680/index.html"
+        },
+        {
+          "label": "FY2027 application form (indexed)",
+          "url": "https://www.city.munakata.lg.jp/kiji00310680/3_10680_20336_up_m6y5zwpy.pdf"
+        },
+        {
+          "label": "Official department",
+          "url": "https://www.city.munakata.lg.jp/list00043.html"
+        }
+      ]
+    },
+    {
+      "id": "munakata-fy27-grade2",
+      "employer": "Munakata City",
+      "japanese": "宗像市 小学校英語専科指導教員・英語指導助手（会計年度2級）",
+      "prefecture": "Fukuoka",
+      "category": "Separate municipal recruitment",
+      "status": "FY2027 notice indexed — verify",
+      "level": "Elementary",
+      "license": "特別免許状 if no ordinary license",
+      "exam": "Municipal recruitment separate from conventional prefectural teacher exam; exact FY2027 selection method unverified.",
+      "fit": "Explicit ALT experience ≥2 years in official FY2026 page; FY2027 indexed notice retains special-license requirement. Ordinary driving license required in FY2026; reconfirm current details.",
+      "timing": "FY2027 notice updated Dec 1, 2026 per index; current PDF could not be opened. FY2026 grade 2 was approximately 16 working days/month, not current confirmed terms.",
+      "contact": "Regional Education Liaison Office; 0940-36-1121 (city main)",
+      "details": "Elementary foreign-language teaching and assistance. Confirm FY2027 application deadline, duties as teacher rather than assistant, salary, visa, driving and availability of August start directly.",
+      "sources": [
+        {
+          "label": "Official grade 2 notice",
+          "url": "https://www.city.munakata.lg.jp/kiji0038790/index.html"
+        },
+        {
+          "label": "FY2027 recruitment guidelines PDF (indexed; inaccessible on retrieval)",
+          "url": "https://www.city.munakata.lg.jp/kiji0038790/3_8790_20329_up_7v4igv8t.pdf"
+        }
+      ]
+    },
+    {
+      "id": "saitama-alt-awards",
+      "employer": "Saitama Prefectural BOE",
+      "japanese": "埼玉県 外国語指導助手からの特別免許状授与事例",
+      "prefecture": "Saitama",
+      "category": "ALT precedent / employer recommendation",
+      "status": "Documented awards — no vacancy verified",
+      "level": "Elementary / junior high / high school",
+      "license": "特別免許状（外国語）",
+      "exam": "Employer recommendation and 教育職員検定 explicitly separate from prefectural recruitment examination route; individual public appointment outside normal exam unverified.",
+      "fit": "Directly relevant documented precedent: ALT work of at least one school term is cited among past award examples. Not a guaranteed eligibility threshold or job offer.",
+      "timing": "Published awards March 31 and September 30 annually; check deadlines and ability to start in August.",
+      "contact": "048-830-6674",
+      "details": "Public, national and private school award history. Contact prospective BOE or school first for appointment and nomination. Ask about fixed-term, fiscal-year or private school positions.",
+      "sources": [
+        {
+          "label": "Official award examples and application",
+          "url": "https://www.pref.saitama.lg.jp/f2210/kyouin-menkyo-tokumen.html"
+        }
+      ]
+    },
+    {
+      "id": "hamamatsu-kosei-precedent",
+      "employer": "Hamamatsu Gakuin Kosei Junior/Senior High School",
+      "japanese": "浜松学院興誠中学校・高等学校",
+      "prefecture": "Shizuoka",
+      "category": "ALT precedent / employer recommendation",
+      "status": "English special-license precedent — no vacancy verified",
+      "level": "Junior high / high school",
+      "license": "特別免許状（英語）",
+      "exam": "Private-school precedent; exact recruitment process and whether past recipients were ALTs not verified.",
+      "fit": "Relevant potential school employer; foreign English teaching cases listed by MEXT. Prior experience criteria and nationality/Japanese requirements not verified.",
+      "timing": "No current vacancy or start date verified.",
+      "contact": "School hiring contact to identify.",
+      "details": "MEXT lists two English teachers in its special-license case directory. Do not infer an ongoing recruiting program.",
+      "sources": [
+        {
+          "label": "MEXT documented case directory",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/jirei/index.html"
+        }
+      ]
+    },
+    {
+      "id": "kobe-special-selection",
+      "employer": "Kobe City BOE",
+      "japanese": "神戸市 教員免許状を持たない者を対象とした特別選考",
+      "prefecture": "Hyogo",
+      "category": "Alternative teacher examination",
+      "status": "Separate special selection — not primary target",
+      "level": "Elementary / junior high / high school",
+      "license": "特別免許状（英語）",
+      "exam": "Special recruitment selection for regular appointments, successful candidates nominated for Hyogo assessment. Not verified exam-free; do not classify as direct.",
+      "fit": "Potential backup; English school levels confirmed; ALT-specific eligibility, nationality, language and written selection criteria need current guideline review.",
+      "timing": "Official overview says annual April–May recruitment; FY2027 cycle not treated as open.",
+      "contact": "Use official recruitment contact.",
+      "details": "Kobe separately offers temporary appointments with 臨時免許状; this is not a special license and must be tracked separately.",
+      "sources": [
+        {
+          "label": "Official selection routes",
+          "url": "https://www.city.kobe.lg.jp/a55153/20230712840428.html"
+        },
+        {
+          "label": "Special license recruitment",
+          "url": "https://www.city.kobe.lg.jp/a55153/saiyo/tokumen.html"
+        }
+      ]
+    },
+    {
+      "id": "hokkaido-municipal-framework",
+      "employer": "Hokkaido municipal BOEs / private schools",
+      "japanese": "北海道 市町村教育委員会・学校法人の推薦",
+      "prefecture": "Hokkaido",
+      "category": "Employer recommendation only",
+      "status": "Framework verified — no vacancy",
+      "level": "School level and English to verify",
+      "license": "特別免許状",
+      "exam": "FY2026 official guidance allows nomination by municipal BOE/private employer; explicitly requires special recruitment selection for prefectural-school employment.",
+      "fit": "Potential local hiring route; candidate must identify actual appointing authority and confirm eligibility/selection.",
+      "timing": "No compatible vacancy or award timing verified.",
+      "contact": "011-204-5722 (FY2026 official page)",
+      "details": "Ask prospective school or municipal BOE to confirm appointment, sponsorship and required selection before proceeding.",
+      "sources": [
+        {
+          "label": "FY2026 licensing procedure",
+          "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/ksi/menkyo/121478.html"
+        }
+      ]
+    }
+  ]
+}
