@@ -1,19 +1,19 @@
 {
-  "asOf": "2026-12-17",
-  "coverage": "Dec 17: three combined Japanese/English searches targeting priority prefectures, nationwide municipal titles, ALT Direct, JALT and Jobs in Japan; results included official municipal notices, public-sector aggregator and Hello Work mirror. Urasoe closed; Niigata secondary pay/application details added; Ebetsu, Tochigi and Miyakonojo reconfirmed. Iwata dispatch procurement excluded. No confirmed August 2027 start. Other boards and individual municipalities/private schools not comprehensively checked.",
+  "asOf": "2026-12-18",
+  "coverage": "Dec 18 JST: priority-region and Noto searches, nationwide municipal notices, official Niigata and Miyazaki bilingual PDFs, Chiba rolling registries, Hello Work, ALT Direct, public-sector index, Jobs in Japan, JALT, combined job board/Reddit/Japan Source Signal queries. No confirmed Aug 2027 start; Narashino historical August cycle identified. Some form downloads inaccessible; private schools and individual boards not exhaustively checked.",
   "records": [
     {
       "id": "niigata-27",
       "employer": "Niigata City",
       "japanese": "新潟市",
       "prefecture": "Niigata",
-      "status": "Upcoming / verify",
+      "status": "Upcoming",
       "cycle": "FY2027",
       "start": "2027-04-01",
       "deadline": "2027-01-22",
-      "pay": "¥258,164/month (secondary summary; verify official PDF)",
-      "compatibility": "Earlier than Aug 2027",
-      "details": "Reported application Dec 23–Jan 22. Part-time ALT; Japanese school English teaching experience. Current indexed official notice includes bilingual guidelines and application forms, but cached page showed prior cycle. Confirm terms. 025-226-3257 (prior cached page). Dec 17: secondary summary reports postal arrival deadline, résumé/declaration, graduation certificate, residence-status evidence, applicable driving/qualification copies and stamped return envelope. Annual base ¥3,097,968 if 12 months paid at reported rate; not independently verified.",
+      "pay": "¥258,164/month (official)",
+      "compatibility": "Earlier than Aug 2027; April contract exclusion",
+      "details": "Reported application Dec 23–Jan 22. Part-time ALT; Japanese school English teaching experience. Current indexed official notice includes bilingual guidelines and application forms, but cached page showed prior cycle. Confirm terms. 025-226-3257 (prior cached page). Dec 17: secondary summary reports postal arrival deadline, résumé/declaration, graduation certificate, residence-status evidence, applicable driving/qualification copies and stamped return envelope. Annual base ¥3,097,968 if 12 months paid at reported rate; not independently verified. Dec 18 official PDF verification: ¥258,164/month incl regional allowance, ¥3,097,968 if 12 months paid; 35h/week, 8:15–16:00 incl 45min break, weekends/holidays/year-end off, paid and special leave, health/pension/employment insurance. Degree, native/equivalent English, Japanese school experience or teaching skills, commute; car may be needed. Explicitly must not be under contract with another employer on Apr 1, 2027, even though midyear waitlist appointments are possible. Ask BOE about exception before applying. Up to four conditional renewals. Trackable postal mail only, official form/pledge, diploma, residence proof, license/certificates if held, stamped return envelope. Feb 2 English interview and mock lesson; results within 3 days; waitlist valid to Mar 31 2028. 025-226-3256 for selection. Bonus not confirmed.",
       "sources": [
         {
           "label": "Official notice and documents",
@@ -26,9 +26,25 @@
         {
           "label": "Hiring calendar",
           "url": "https://altpayjapan.com/guides/hiring-calendar"
+        },
+        {
+          "label": "English guidelines",
+          "url": "https://www.city.niigata.lg.jp/kosodate/gakko/oshirase/20200821saiyousenkou.files/261125r9gaikokugoshidoujosyu.English.pdf"
+        },
+        {
+          "label": "Japanese guidelines",
+          "url": "https://www.city.niigata.lg.jp/kosodate/gakko/oshirase/20200821saiyousenkou.files/261125r9gaikokugoshidoujosyu.pdf"
+        },
+        {
+          "label": "Application PDF",
+          "url": "https://www.city.niigata.lg.jp/kosodate/gakko/oshirase/20200821saiyousenkou.files/261125rirekisyo.doc.pdf.pdf"
+        },
+        {
+          "label": "Application Word (linked, retrieval failed)",
+          "url": "https://www.city.niigata.lg.jp/kosodate/gakko/oshirase/20200821saiyousenkou.files/261125rirekisyo.docx"
         }
       ],
-      "indexed": "2026-12-17"
+      "indexed": "2026-12-18"
     },
     {
       "id": "nagano-26",
@@ -733,6 +749,138 @@
         }
       ],
       "indexed": "2026-12-16"
+    },
+    {
+      "id": "miyazaki-flaa-27",
+      "employer": "Miyazaki City",
+      "japanese": "宮崎市 外国語活動アシスタント（FLAA）",
+      "prefecture": "Miyazaki",
+      "status": "Open",
+      "cycle": "FY2027 FLAA",
+      "start": "2027-05-01",
+      "deadline": "2027-01-13",
+      "pay": "¥2,400/hour",
+      "compatibility": "Earlier than Aug 2027; all terms required",
+      "details": "Direct municipal adjacent ALT role, approx 18, ES grades 1–4, events grades 3–4. All three terms required: May 1–Jul 31, Aug 24–Dec 24, Jan 4–Mar 31. May 6 orientation. Up to 19h/week, 5h/day, 5 days/week, generally 8:30–14:30 excluding lunch; commuting allowance, paid/other leave, no social insurance. Non-Japanese nationality, residence card, native/second-language English, Japanese sufficient for planning meetings. Apply Dec 14–Jan 13 arrival, mail/email/in person; photo form and residence card copies; in-person 9–17. Screening Jan 22, Japanese interview and 10-minute trial Feb 8–10, results Feb 24. Candidate list one year, hiring as needed; no guaranteed appointment. Aug-only exception unverified. 0985-28-2426; miyazaki-alt@g.mcnet.ed.jp. Bonus/renewal not specified.",
+      "sources": [
+        {
+          "label": "Official notice",
+          "url": "https://www.city.miyazaki.miyazaki.jp/education/school/schools/335284.html"
+        },
+        {
+          "label": "English guidelines",
+          "url": "https://www.city.miyazaki.miyazaki.jp/fs/9/0/2/8/2/4/_/English_Recruitment_Guidelines.pdf"
+        },
+        {
+          "label": "Japanese guidelines",
+          "url": "https://www.city.miyazaki.miyazaki.jp/fs/9/0/3/5/5/0/_/Japanese_Recruitement_Gudelines.pdf"
+        },
+        {
+          "label": "Application PDF",
+          "url": "https://www.city.miyazaki.miyazaki.jp/fs/9/0/3/5/4/9/_/APPLICATION_FORM.pdf"
+        },
+        {
+          "label": "Application Word (retrieval failed)",
+          "url": "https://www.city.miyazaki.miyazaki.jp/fs/9/0/3/5/5/1/_/APPLICATION_FORM.docx"
+        },
+        {
+          "label": "Google form document (retrieval failed)",
+          "url": "https://docs.google.com/document/d/1AX1BtRNOlms6XZpsVKhrxRlxDqF_rhLx3JAWt_MjMUs/copy?usp=sharing"
+        },
+        {
+          "label": "Japanese flyer",
+          "url": "https://www.city.miyazaki.miyazaki.jp/fs/9/0/3/5/8/7/_/Japanese_Recruitment_Flyer.pdf"
+        },
+        {
+          "label": "English flyer",
+          "url": "https://www.city.miyazaki.miyazaki.jp/fs/9/0/3/5/8/5/_/English_Recruitment_Flyer.pdf"
+        },
+        {
+          "label": "Map",
+          "url": "https://www.city.miyazaki.miyazaki.jp/fs/7/4/3/3/1/9/_/743319.pdf"
+        }
+      ],
+      "indexed": "2026-12-18"
+    },
+    {
+      "id": "matsudo-hs-rolling",
+      "employer": "Matsudo Municipal High School",
+      "japanese": "松戸市立松戸高等学校 外国語指導助手",
+      "prefecture": "Chiba",
+      "status": "Registration",
+      "cycle": "Rolling one-year registration",
+      "start": null,
+      "deadline": null,
+      "pay": "¥2,620/hour",
+      "compatibility": "Potential midyear; vacancy unconfirmed",
+      "details": "Official April 2026 notice accepts registration even without vacancies, valid one year from receipt. High school only. Foreign-language assistance and materials; approx 5 days/week up to 29h, weekends/holidays off, school holidays negotiable. Work-authorized residence, junior college or university degree, foreign language proficiency and staff communication. Photo CV and registration form by post or in person; screening/interview upon vacancy. 047-385-3201. Bonus, benefits and actual term unconfirmed.",
+      "sources": [
+        {
+          "label": "Official registration",
+          "url": "https://www.city.matsudo.chiba.jp/kyouiku/kyoiku_saiyo/gakkou/saiyou.html"
+        },
+        {
+          "label": "Excel registration form (retrieval failed)",
+          "url": "https://www.city.matsudo.chiba.jp/kyouiku/kyoiku_saiyo/gakkou/saiyou.files/touroku.xlsx"
+        }
+      ],
+      "indexed": "2026-12-18"
+    },
+    {
+      "id": "abiko-rolling-26-28",
+      "employer": "Abiko City",
+      "japanese": "我孫子市 外国語指導助手",
+      "prefecture": "Chiba",
+      "status": "Registration",
+      "cycle": "Rolling FY2026–FY2028 (registry)",
+      "start": null,
+      "deadline": null,
+      "pay": "¥2,200+/hour (secondary; PDF table alignment unverified)",
+      "compatibility": "Potential midyear; vacancy unconfirmed",
+      "details": "Official registry updated Dec 16; ALT role 63 in BOE appendix, ES/JHS language assistance/materials. Foreign nationality, native/equivalent English, bachelor-equivalent, conversational Japanese. Register online or photo form by post/in person; selection when needed, no guaranteed appointment. Secondary index reports FY2026–FY2028 registry and ¥2,200+/h; verify table alignment and terms with BOE. Hours, benefits, actual start not confirmed.",
+      "sources": [
+        {
+          "label": "Official registry",
+          "url": "https://www.city.abiko.chiba.jp/shisei/shinososhiki/kaikeinendo/boshuu2023-2025.html"
+        },
+        {
+          "label": "BOE role list",
+          "url": "https://www.city.abiko.chiba.jp/shisei/shinososhiki/kaikeinendo/boshuu2023-2025.files/beppyou2-202612koushin.pdf"
+        },
+        {
+          "label": "Registration guidelines",
+          "url": "https://www.city.abiko.chiba.jp/shisei/shinososhiki/kaikeinendo/boshuu2023-2025.files/tourokuannnai202612kousin.pdf"
+        },
+        {
+          "label": "Secondary index",
+          "url": "https://koumuinjob.jp/jobs/0ee8f98c76534e8d6afa8cb1"
+        }
+      ],
+      "indexed": "2026-12-18"
+    },
+    {
+      "id": "narashino-26-summer",
+      "employer": "Narashino City",
+      "japanese": "習志野市 ALT（外国語指導助手）",
+      "prefecture": "Chiba",
+      "status": "Registration",
+      "cycle": "FY2026 historical summer cycle / registry",
+      "start": "2026-08-10",
+      "deadline": "2027-03-31",
+      "pay": "¥280,000–325,000/month (Jan 2025 reference)",
+      "compatibility": "Historical summer precedent; FY2027 unconfirmed",
+      "details": "Official FY2026 education role list explicitly divides terms Apr 1–Aug 9 and Aug 10–Mar 31. ES/JHS, international activities, clubs and speech contests; 7h/day 8:15–16:00, five days/week; no listed qualification in table. Secondary index reports registration through Mar 31 2027, conditional benefits/bonus and renewal; not a confirmed vacancy. Monitor FY2027 August cycle. 047-451-1151 city main.",
+      "sources": [
+        {
+          "label": "Official FY2026 role list",
+          "url": "https://www.city.narashino.lg.jp/material/files/group/131/kyouiku2.pdf"
+        },
+        {
+          "label": "Secondary registration listing",
+          "url": "https://koumuinjob.jp/jobs/0d7d1cb5c6568f3243158523"
+        }
+      ],
+      "indexed": "2026-12-18"
     }
   ]
 }
