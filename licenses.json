@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-17",
-  "coverage": "Initial research: all 47 prefectures indexed via MEXT directory, selected prefectural guidance reviewed, two municipal FY2027 notices indexed (same city), other precedent and framework records identified. Not an exhaustive crawl of municipal sites, and no August 2027 appointment confirmed. Current Munakata attachments not retrievable; exact terms must be confirmed. Directory links may be stale. Additional review identified Chiba's matching register and Kanagawa private-school selection framework; Nagasaki exam-linked backup. No claim of nationwide municipal completion. | 2026-12-17: MEXT directory and case FAQ, priority-region combined searches, six Tohoku prefectural guidance pages, Tokyo, Toyonaka municipal notices and historical PDF, private school search (Suma and Momoyama ordinary license required), MEXT IB job index. No new confirmed priority-region or August start. Individual municipalities and job boards not exhaustively searched; FY2027 Toyonaka Word attachment inaccessible.",
+  "coverage": "Initial research: all 47 prefectures indexed via MEXT directory, selected prefectural guidance reviewed, two municipal FY2027 notices indexed (same city), other precedent and framework records identified. Not an exhaustive crawl of municipal sites, and no August 2027 appointment confirmed. Current Munakata attachments not retrievable; exact terms must be confirmed. Directory links may be stale. Additional review identified Chiba's matching register and Kanagawa private-school selection framework; Nagasaki exam-linked backup. No claim of nationwide municipal completion. | 2026-12-17: MEXT directory and case FAQ, priority-region combined searches, six Tohoku prefectural guidance pages, Tokyo, Toyonaka municipal notices and historical PDF, private school search (Suma and Momoyama ordinary license required), MEXT IB job index. No new confirmed priority-region or August start. Individual municipalities and job boards not exhaustively searched; FY2027 Toyonaka Word attachment inaccessible. | 2026-12-17 follow-up: FY2027 Toyonaka guidelines inspected from supplied official document; Teikyo and Fukuoka Futaba recruitment notices directly rechecked. No August appointment confirmed. Other follow-up leads pending independent source recheck.",
   "nationalSources": [
     {
       "label": "MEXT guidance and external professionals",
@@ -1111,26 +1111,72 @@
       "japanese": "豊中市 特別免許状授与に関する募集（常勤講師・英語科）",
       "prefecture": "Osaka",
       "category": "Separate municipal recruitment",
-      "status": "FY2027 notice verified — deadline and availability unconfirmed",
+      "status": "FY2027 deadline passed (November 6, 2026)",
       "level": "Elementary / junior high",
       "license": "特別免許状（英語）",
-      "exam": "FY2026 official guidelines confirm municipal document screening and interview, followed by Osaka BOE licensing application and decision; no ordinary teacher recruitment exam listed in that historical process. FY2027 selection details not retrieved.",
+      "exam": "FY2027 official guidelines: municipal document screening and interview, Osaka BOE licensing application and decision. No ordinary teacher recruitment examination listed.",
       "fit": "Current English criterion is professional experience in English-centered work (examples university teaching and interpreting); ALT experience is potentially relevant but not explicitly listed. Nationality, Japanese, degree, visa, driving and foreign-license conditions not confirmed.",
-      "timing": "FY2027 page updated 2026-10-16. Current deadline and start unverified; prior cycle deadline 2025-10-31, interview around November 2025, license award 2026-03-31, employment 2026-04-01 to 2027-03-31. August start not confirmed.",
+      "timing": "Deadline 2026-11-06; selection early December 2026; award 2027-03-31; appointment 2027-04-01 to 2028-03-31. August start and supplementary recruitment unverified.",
       "contact": "Toyonaka BOE 教職員課 人事係 06-6858-2560",
-      "details": "Full-time municipal school subject instruction. Historical FY2026 notice: 38h45/week, five days; FY2025 university graduate reference monthly basic compensation approximately ¥280,000+ including specified allowances; experience adjustments and conditional bonuses/allowances. Not verified FY2027 salary. Current Word attachment inaccessible; historical PDF page 1 visually checked. Do not infer deadline from separate ordinary lecturer recruitment.",
+      "details": "Full-time municipal elementary, junior high and compulsory education schools; 38h45/week, five days. FY2026 reference basic monthly compensation: associate ¥287,000+, bachelor ¥312,000+, master ¥320,000+, doctorate ¥340,000+. Experience adjustments and conditional allowances/bonuses. FY2027 official Word guidelines inspected from supplied copy; elementary English specialist assignment, renewal and foreign-national eligibility not specified.",
       "sources": [
         {
           "label": "FY2027 official notice",
           "url": "https://www.city.toyonaka.osaka.jp/kosodate/kyo_iin/kyoshokuin/R8tokumen.html"
         },
         {
-          "label": "FY2027 Word guidelines (retrieval unavailable)",
+          "label": "FY2027 official Word guidelines (supplied copy inspected)",
           "url": "https://www.city.toyonaka.osaka.jp/kosodate/kyo_iin/kyoshokuin/R8tokumen.files/R9bosyuu.docx"
         },
         {
           "label": "FY2026 historical official guidelines",
           "url": "https://www.city.toyonaka.osaka.jp/kosodate/kyo_iin/kyoshokuin/R8tokumen.files/01_R8.pdf"
+        },
+        {
+          "label": "FY2027 recruitment page listed in guidelines",
+          "url": "https://www.city.toyonaka.osaka.jp/kosodate/kyo_iin/kyoshokuin/R9tokumen.html"
+        }
+      ]
+    },
+    {
+      "id": "teikyo-native-english-fy27",
+      "employer": "Teikyo Junior and Senior High School",
+      "japanese": "帝京中学校・高等学校 英語科常勤講師（ネイティブ教員）",
+      "prefecture": "Tokyo",
+      "category": "Separate private-school recruitment",
+      "status": "Advertised — deadline December 25, 2026",
+      "level": "Junior high / high school",
+      "license": "Unlicensed applicants accepted; special-license sponsorship unverified",
+      "exam": "Document screening, interview and demonstration lesson",
+      "fit": "Native English speaker; Japanese license, homeroom experience or mathematics teaching preferred but not mandatory.",
+      "timing": "Deadline 2026-12-25; start 2027-04-01; August start unverified.",
+      "contact": "International Course Director; seki@i-teikyo.ed.jp; 03-3963-6383",
+      "details": "One full-time position; salary per school regulations. Confirm independent teaching duties and licensing arrangements.",
+      "sources": [
+        {
+          "label": "Official recruitment notice",
+          "url": "https://www.teikyo.ed.jp/recruit/"
+        }
+      ]
+    },
+    {
+      "id": "fukuoka-futaba-gc-fy27",
+      "employer": "Fukuoka Futaba Elementary School",
+      "japanese": "福岡雙葉小学校 常勤講師（担任）",
+      "prefecture": "Fukuoka",
+      "category": "Separate private-school recruitment",
+      "status": "Advertised — deadline December 28, 2026 noon",
+      "level": "Elementary",
+      "license": "Special-license application supported; home-country full teaching license specified",
+      "exam": "Document review, interview, school tour and demonstration lesson",
+      "fit": "Native-level English; home-country full teaching license wording is a significant eligibility obstacle for unlicensed candidates.",
+      "timing": "Deadline 2026-12-28 noon; start 2027-04-01; annual renewal and possible tenure; August start unverified.",
+      "contact": "Application contact in JALT advertisement",
+      "details": "Homeroom teacher, not ALT; English, mathematics, science, PE and home economics in English. Advertised starting annual salary ¥4.6–5 million, approximately four months bonus mentioned separately; confirm total package. Successful candidates provide transcripts for special-license application.",
+      "sources": [
+        {
+          "label": "Employer advertisement on JALT",
+          "url": "https://jalt-publications.org/jobs/30201-full-time-teacher-changqinjiangshidanren"
         }
       ]
     }
