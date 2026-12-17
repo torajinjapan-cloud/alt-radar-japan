@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-16",
-  "coverage": "Initial research: all 47 prefectures indexed via MEXT directory, selected prefectural guidance reviewed, two municipal FY2027 notices indexed (same city), other precedent and framework records identified. Not an exhaustive crawl of municipal sites, and no August 2027 appointment confirmed. Current Munakata attachments not retrievable; exact terms must be confirmed. Directory links may be stale. Additional review identified Chiba's matching register and Kanagawa private-school selection framework; Nagasaki exam-linked backup. No claim of nationwide municipal completion.",
+  "asOf": "2026-12-17",
+  "coverage": "Initial research: all 47 prefectures indexed via MEXT directory, selected prefectural guidance reviewed, two municipal FY2027 notices indexed (same city), other precedent and framework records identified. Not an exhaustive crawl of municipal sites, and no August 2027 appointment confirmed. Current Munakata attachments not retrievable; exact terms must be confirmed. Directory links may be stale. Additional review identified Chiba's matching register and Kanagawa private-school selection framework; Nagasaki exam-linked backup. No claim of nationwide municipal completion. | 2026-12-17: MEXT directory and case FAQ, priority-region combined searches, six Tohoku prefectural guidance pages, Tokyo, Toyonaka municipal notices and historical PDF, private school search (Suma and Momoyama ordinary license required), MEXT IB job index. No new confirmed priority-region or August start. Individual municipalities and job boards not exhaustively searched; FY2027 Toyonaka Word attachment inaccessible.",
   "nationalSources": [
     {
       "label": "MEXT guidance and external professionals",
@@ -47,8 +47,8 @@
       "prefecture": "Aomori",
       "japanese": "青森県",
       "phone": "017-734-9893",
-      "review": "Directory only",
-      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route.",
+      "review": "Recommendation framework verified",
+      "details": "Employer nomination mandatory; no individual application; expert interview and qualification assessment. Advance consultation required. No specific English vacancy verified.",
       "sources": [
         {
           "label": "Licensing authority / official guidance",
@@ -65,8 +65,8 @@
       "prefecture": "Iwate",
       "japanese": "岩手県",
       "phone": "019-629-6124",
-      "review": "Directory only",
-      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route.",
+      "review": "Recommendation framework verified",
+      "details": "Official page updated 2026-04-01 covers elementary, junior high and high school subjects; employer nomination based on educational necessity, expert input and prefectural assessment. No direct vacancy verified.",
       "sources": [
         {
           "label": "Licensing authority / official guidance",
@@ -83,8 +83,8 @@
       "prefecture": "Miyagi",
       "japanese": "宮城県",
       "phone": "022-211-3639",
-      "review": "Directory only",
-      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route.",
+      "review": "Recommendation framework verified",
+      "details": "Published application windows July 1–25 and January 4–25; awards October 1 and March 31 respectively. Employer nomination, documents and expert interview. For August start plan for March award or confirm exception. No specific vacancy verified.",
       "sources": [
         {
           "label": "Licensing authority / official guidance",
@@ -93,6 +93,10 @@
         {
           "label": "MEXT contact directory",
           "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        },
+        {
+          "label": "Official guidance reviewed 2026-12-17",
+          "url": "https://www.pref.miyagi.jp/soshiki/ky-teacher/menkyo6.html"
         }
       ]
     },
@@ -101,8 +105,8 @@
       "prefecture": "Akita",
       "japanese": "秋田県",
       "phone": "018-860-5141",
-      "review": "Directory only",
-      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route.",
+      "review": "Recommendation framework verified",
+      "details": "Official page updated 2026-04-01 requires prospective employer nomination and review committee assessment; no individual applications. No specific English vacancy verified.",
       "sources": [
         {
           "label": "Licensing authority / official guidance",
@@ -119,8 +123,8 @@
       "prefecture": "Yamagata",
       "japanese": "山形県",
       "phone": "023-630-2438",
-      "review": "Directory only",
-      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route.",
+      "review": "Recommendation framework verified",
+      "details": "Employer nomination required; annual expert interview committee in December under published 2024-07-03 guidance. August start requires advance planning; no specific vacancy verified.",
       "sources": [
         {
           "label": "Licensing authority / official guidance",
@@ -129,6 +133,10 @@
         {
           "label": "MEXT contact directory",
           "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        },
+        {
+          "label": "Official guidance reviewed 2026-12-17",
+          "url": "https://www400.pref.yamagata.jp/700026/bunkyo/kyoiku/kyoin/menkyo/tokubetsu-menkyo.html"
         }
       ]
     },
@@ -137,8 +145,8 @@
       "prefecture": "Fukushima",
       "japanese": "福島県",
       "phone": "024-521-7796",
-      "review": "Directory only",
-      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route.",
+      "review": "Recommendation framework verified",
+      "details": "Municipal BOE or school corporation nomination required; employer must consult in advance. At least approximately three months from application to decision. No specific vacancy verified.",
       "sources": [
         {
           "label": "Licensing authority / official guidance",
@@ -147,6 +155,10 @@
         {
           "label": "MEXT contact directory",
           "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        },
+        {
+          "label": "Official guidance reviewed 2026-12-17",
+          "url": "https://www.pref.fukushima.jp/sec/70056a/gimukyoiku46.html"
         }
       ]
     },
@@ -245,8 +257,8 @@
       "prefecture": "Tokyo",
       "japanese": "東京都",
       "phone": "03-5320-6788",
-      "review": "Official indexed lead",
-      "details": "Official licensing page confirms school-level and subject-specific special licenses; direct English appointment not established.",
+      "review": "Recommendation framework verified",
+      "details": "Official guidance confirms subject- and school-level-specific licenses, employer nomination, document assessment and expert interview. No direct English appointment verified.",
       "sources": [
         {
           "label": "Licensing authority / official guidance",
@@ -505,8 +517,8 @@
       "prefecture": "Osaka",
       "japanese": "大阪府",
       "phone": "06-6944-6180",
-      "review": "Recommendation framework verified",
-      "details": "Official page describes prospective employer nomination and no personal applications; direct English recruitment unverified.",
+      "review": "Municipal recruitment verified",
+      "details": "Toyonaka City FY2027 advertises full-time subject teachers without ordinary licenses; FY2026 guidelines confirm municipal document screening and interview followed by Osaka licensing assessment. Current deadline and detailed terms unverified.",
       "sources": [
         {
           "label": "Licensing authority / official guidance",
@@ -515,6 +527,10 @@
         {
           "label": "MEXT contact directory",
           "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        },
+        {
+          "label": "Official guidance reviewed 2026-12-17",
+          "url": "https://www.city.toyonaka.osaka.jp/kosodate/kyo_iin/kyoshokuin/R8tokumen.html"
         }
       ]
     },
@@ -1086,6 +1102,35 @@
         {
           "label": "Official teacher recruitment FAQ",
           "url": "https://www.pref.nagasaki.jp/doc/page-770737.html"
+        }
+      ]
+    },
+    {
+      "id": "toyonaka-fy27-special",
+      "employer": "Toyonaka City BOE",
+      "japanese": "豊中市 特別免許状授与に関する募集（常勤講師・英語科）",
+      "prefecture": "Osaka",
+      "category": "Separate municipal recruitment",
+      "status": "FY2027 notice verified — deadline and availability unconfirmed",
+      "level": "Elementary / junior high",
+      "license": "特別免許状（英語）",
+      "exam": "FY2026 official guidelines confirm municipal document screening and interview, followed by Osaka BOE licensing application and decision; no ordinary teacher recruitment exam listed in that historical process. FY2027 selection details not retrieved.",
+      "fit": "Current English criterion is professional experience in English-centered work (examples university teaching and interpreting); ALT experience is potentially relevant but not explicitly listed. Nationality, Japanese, degree, visa, driving and foreign-license conditions not confirmed.",
+      "timing": "FY2027 page updated 2026-10-16. Current deadline and start unverified; prior cycle deadline 2025-10-31, interview around November 2025, license award 2026-03-31, employment 2026-04-01 to 2027-03-31. August start not confirmed.",
+      "contact": "Toyonaka BOE 教職員課 人事係 06-6858-2560",
+      "details": "Full-time municipal school subject instruction. Historical FY2026 notice: 38h45/week, five days; FY2025 university graduate reference monthly basic compensation approximately ¥280,000+ including specified allowances; experience adjustments and conditional bonuses/allowances. Not verified FY2027 salary. Current Word attachment inaccessible; historical PDF page 1 visually checked. Do not infer deadline from separate ordinary lecturer recruitment.",
+      "sources": [
+        {
+          "label": "FY2027 official notice",
+          "url": "https://www.city.toyonaka.osaka.jp/kosodate/kyo_iin/kyoshokuin/R8tokumen.html"
+        },
+        {
+          "label": "FY2027 Word guidelines (retrieval unavailable)",
+          "url": "https://www.city.toyonaka.osaka.jp/kosodate/kyo_iin/kyoshokuin/R8tokumen.files/R9bosyuu.docx"
+        },
+        {
+          "label": "FY2026 historical official guidelines",
+          "url": "https://www.city.toyonaka.osaka.jp/kosodate/kyo_iin/kyoshokuin/R8tokumen.files/01_R8.pdf"
         }
       ]
     }
