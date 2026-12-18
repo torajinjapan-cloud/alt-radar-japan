@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-18",
-  "coverage": "Dec 18 JST: priority-region and Noto searches, nationwide municipal notices, official Niigata and Miyazaki bilingual PDFs, Chiba rolling registries, Hello Work, ALT Direct, public-sector index, Jobs in Japan, JALT, combined job board/Reddit/Japan Source Signal queries. No confirmed Aug 2027 start; Narashino historical August cycle identified. Some form downloads inaccessible; private schools and individual boards not exhaustively checked.",
+  "asOf": "2026-12-19",
+  "coverage": "Priority-region and nationwide Japanese/English searches, official municipal notices, ALT Direct and combined job-board queries. Gyoda added; three Dec 18 intakes closed. No confirmed August 2027 start. Individual municipalities and job boards not comprehensively checked. Iwata and Nishinomiya dispatch excluded.",
   "records": [
     {
       "id": "niigata-27",
@@ -143,13 +143,13 @@
       "employer": "Nagareyama City",
       "japanese": "流山市",
       "prefecture": "Chiba",
-      "status": "Open",
+      "status": "Closed",
       "cycle": "FY2027",
       "start": "2027-04-01",
       "deadline": "2026-12-18",
       "pay": "FY2026 reference ¥328,800/month",
       "compatibility": "Earlier than Aug 2027",
-      "details": "Contract through Mar 31, 2028; 35h/week excluding specified closure periods. FY2027 pay unconfirmed. ES/JHS, degree, foreign nationality, conversational Japanese, social insurance, conditional renewal. Japanese photo application, English CV, residence card, diploma/credentials, essay. Screening by Jan 8; interview/mock lesson Jan 25. 04-7150-6105.",
+      "details": "Contract through Mar 31, 2028; 35h/week excluding specified closure periods. FY2027 pay unconfirmed. ES/JHS, degree, foreign nationality, conversational Japanese, social insurance, conditional renewal. Japanese photo application, English CV, residence card, diploma/credentials, essay. Screening by Jan 8; interview/mock lesson Jan 25. 04-7150-6105. Dec 19: advertised Dec 18 intake closed; subsequent intake not confirmed.",
       "sources": [
         {
           "label": "Official notice and forms",
@@ -343,13 +343,13 @@
       "employer": "Higashimiyoshi Town",
       "japanese": "東みよし町",
       "prefecture": "Tokushima",
-      "status": "Registration",
+      "status": "Closed",
       "cycle": "FY2027",
       "start": "2027-04-01",
       "deadline": "2026-12-18",
       "pay": "Unverified",
       "compatibility": "Earlier than Aug 2027",
-      "details": "Priority selection through Dec 18; municipal full-time ALT listed, April 2027–March 2028. Confirm pay and qualification in guideline.",
+      "details": "Priority selection through Dec 18; municipal full-time ALT listed, April 2027–March 2028. Confirm pay and qualification in guideline. Dec 19: advertised Dec 18 intake closed; subsequent intake not confirmed.",
       "sources": [
         {
           "label": "Official registration notice",
@@ -403,13 +403,13 @@
       "employer": "Yamanakako Village",
       "japanese": "山中湖村",
       "prefecture": "Yamanashi",
-      "status": "Registration",
+      "status": "Closed",
       "cycle": "FY2027",
       "start": "2027-04-01",
       "deadline": "2026-12-18",
       "pay": "Unverified",
       "compatibility": "Earlier than Aug 2027",
-      "details": "April 2027–March 2028. ALT inclusion reported by specialist index; verify attached role list.",
+      "details": "April 2027–March 2028. ALT inclusion reported by specialist index; verify attached role list. Dec 19: advertised Dec 18 intake closed; subsequent intake not confirmed.",
       "sources": [
         {
           "label": "Official registration and forms",
@@ -881,6 +881,26 @@
         }
       ],
       "indexed": "2026-12-18"
+    },
+    {
+      "id": "gyoda-27",
+      "employer": "Gyoda City",
+      "japanese": "行田市 外国語指導助手",
+      "prefecture": "Saitama",
+      "status": "Open",
+      "cycle": "FY2027",
+      "start": "2027-04-01",
+      "deadline": "2027-01-08",
+      "pay": "¥2,485+/hour",
+      "compatibility": "Earlier than Aug 2027",
+      "details": "Official notice updated Dec 17, 2026. Approximately 12 positions. Deadline Jan 8 at 17:00 JST. Term Apr 1 2027–Mar 31 2028, school days, generally 9:00–15:30 with 45-minute break. ES/JHS assistance, teacher meetings, materials. Commuting allowance, health, pension, workers’ compensation and employment insurance. Japanese ALT experience required; residence status Instructor, Permanent Resident, Spouse of Japanese National etc., or naturalized Japanese. Contact kyouikusidou@city.gyoda.lg.jp. Application documents, selection, renewal, bonus, leave and driving requirements not established. August start unconfirmed.",
+      "sources": [
+        {
+          "label": "Official bilingual recruitment notice",
+          "url": "https://www.city.gyoda.lg.jp/soshiki/gakkoukyouikubu/kyoiku_shido/boshu/8844.html"
+        }
+      ],
+      "indexed": "2026-12-19"
     }
   ]
 }
