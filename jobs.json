@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-19",
-  "coverage": "Priority-region and nationwide Japanese/English searches, official municipal notices, ALT Direct and combined job-board queries. Gyoda added; three Dec 18 intakes closed. No confirmed August 2027 start. Individual municipalities and job boards not comprehensively checked. Iwata and Nishinomiya dispatch excluded.",
+  "asOf": "2026-12-20",
+  "coverage": "Dec 20: priority-region and Noto queries, nationwide Japanese/English searches, official municipal notices and PDFs, ALT Direct hiring list, public-sector index, GaijinPot and Jobs in Japan results; combined queries targeting Hello Work and other boards. No new qualifying priority-region or August start surfaced. Dispatch excluded; Gifu Portuguese support role excluded. Individual private schools and other boards not comprehensively checked; Iruma Word form retrieval failed.",
   "records": [
     {
       "id": "niigata-27",
@@ -893,14 +893,46 @@
       "deadline": "2027-01-08",
       "pay": "¥2,485+/hour",
       "compatibility": "Earlier than Aug 2027",
-      "details": "Official notice updated Dec 17, 2026. Approximately 12 positions. Deadline Jan 8 at 17:00 JST. Term Apr 1 2027–Mar 31 2028, school days, generally 9:00–15:30 with 45-minute break. ES/JHS assistance, teacher meetings, materials. Commuting allowance, health, pension, workers’ compensation and employment insurance. Japanese ALT experience required; residence status Instructor, Permanent Resident, Spouse of Japanese National etc., or naturalized Japanese. Contact kyouikusidou@city.gyoda.lg.jp. Application documents, selection, renewal, bonus, leave and driving requirements not established. August start unconfirmed.",
+      "details": "Official notice updated Dec 17, 2026. Approximately 12 positions. Deadline Jan 8 at 17:00 JST. Term Apr 1 2027–Mar 31 2028, school days, generally 9:00–15:30 with 45-minute break. ES/JHS assistance, teacher meetings, materials. Commuting allowance, health, pension, workers’ compensation and employment insurance. Japanese ALT experience required; residence status Instructor, Permanent Resident, Spouse of Japanese National etc., or naturalized Japanese. Contact kyouikusidou@city.gyoda.lg.jp. Renewal, bonus and leave not established. August start unconfirmed. Apply by post with photo application form, residence-status evidence and graduation certificate. Document screening followed by interview and any additional selection. Form asks about driving licence and Japanese ability but no mandatory threshold stated.",
       "sources": [
         {
           "label": "Official bilingual recruitment notice",
           "url": "https://www.city.gyoda.lg.jp/soshiki/gakkoukyouikubu/kyoiku_shido/boshu/8844.html"
+        },
+        {
+          "label": "Official application PDF",
+          "url": "https://www.city.gyoda.lg.jp/material/files/group/39/r9ninyo-alt.pdf"
         }
       ],
       "indexed": "2026-12-19"
+    },
+    {
+      "id": "iruma-27",
+      "employer": "Iruma City",
+      "japanese": "入間市 英語指導助手（AET）",
+      "prefecture": "Saitama",
+      "status": "Open",
+      "cycle": "FY2027",
+      "start": "2027-04-01",
+      "deadline": "2027-01-20",
+      "pay": "¥326,238/month (FY2026 reference)",
+      "compatibility": "Earlier than Aug 2027",
+      "details": "One position, direct municipal AET. Apr 1 2027–Mar 31 2028, renewal possible. Apply in person Dec 17–Jan 20 at 16:30, weekdays 9:00–16:30 excluding Dec 29–Jan 3, city hall A building fourth floor. Interview later. FY2026 reference ¥326,238/month including regional allowance; ¥3,914,856 if 12 months at reference rate, FY2027 rate unconfirmed. Reference 35 hours/week, ES 8:30–16:15/JHS 8:15–16:00 with 45-minute break, school holidays worked, first-year paid leave 10 days, commuting allowance subject to rules, mutual aid/pension/employment/workers compensation coverage. Multiple schools; English instruction support, international education, training and speech contests. Native-equivalent English, suitable work visa or Japanese citizenship, teaching experience, conversational Japanese and understanding notice, staff cooperation. Photo application, passport, residence/work status or residence record, graduation certificate, medical certificate within one year. Child safeguarding criminal-history check required. Bonus, driving requirement and August start unconfirmed. Contact school education division 04-2964-1111.",
+      "sources": [
+        {
+          "label": "Official notice",
+          "url": "https://www.city.iruma.saitama.jp/soshiki/gakkokyoikuka/saiyo_jinzai/15511.html"
+        },
+        {
+          "label": "Official guidelines PDF",
+          "url": "https://www.city.iruma.saitama.jp/material/files/group/55/AET_youkou.pdf"
+        },
+        {
+          "label": "Application Word (linked; retrieval failed)",
+          "url": "https://www.city.iruma.saitama.jp/material/files/group/55/application.docx"
+        }
+      ],
+      "indexed": "2026-12-20"
     }
   ]
 }
