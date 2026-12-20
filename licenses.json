@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-19",
-  "coverage": "Initial research: all 47 prefectures indexed via MEXT directory, selected prefectural guidance reviewed, two municipal FY2027 notices indexed (same city), other precedent and framework records identified. Not an exhaustive crawl of municipal sites, and no August 2027 appointment confirmed. Current Munakata attachments not retrievable; exact terms must be confirmed. Directory links may be stale. Additional review identified Chiba's matching register and Kanagawa private-school selection framework; Nagasaki exam-linked backup. No claim of nationwide municipal completion. | 2026-12-17: MEXT directory and case FAQ, priority-region combined searches, six Tohoku prefectural guidance pages, Tokyo, Toyonaka municipal notices and historical PDF, private school search (Suma and Momoyama ordinary license required), MEXT IB job index. No new confirmed priority-region or August start. Individual municipalities and job boards not exhaustively searched; FY2027 Toyonaka Word attachment inaccessible. | 2026-12-17 follow-up: FY2027 Toyonaka guidelines inspected from supplied official document; Teikyo and Fukuoka Futaba recruitment notices directly rechecked. No August appointment confirmed. Other follow-up leads pending independent source recheck. | 2026-12-19: seven previously directory-only prefectures reviewed (Nagano, Tochigi, Yamanashi, Shiga, Kyoto, Mie, Ibaraki); MEXT contact, recruitment and case directories rechecked; combined priority-region searches including selected city names (Nagano, Matsumoto, Kanazawa, Toyama, Fukui), English job-board search and Hokuriku Gakuin official recruitment reviewed. No new qualifying vacancy or August appointment verified. Shiga PDF first page visually checked; remaining text reviewed selectively. Municipal and private-school coverage incomplete.",
+  "asOf": "2026-12-20",
+  "coverage": "Initial research: all 47 prefectures indexed via MEXT directory, selected prefectural guidance reviewed, two municipal FY2027 notices indexed (same city), other precedent and framework records identified. Not an exhaustive crawl of municipal sites, and no August 2027 appointment confirmed. Current Munakata attachments not retrievable; exact terms must be confirmed. Directory links may be stale. Additional review identified Chiba's matching register and Kanagawa private-school selection framework; Nagasaki exam-linked backup. No claim of nationwide municipal completion. | 2026-12-17: MEXT directory and case FAQ, priority-region combined searches, six Tohoku prefectural guidance pages, Tokyo, Toyonaka municipal notices and historical PDF, private school search (Suma and Momoyama ordinary license required), MEXT IB job index. No new confirmed priority-region or August start. Individual municipalities and job boards not exhaustively searched; FY2027 Toyonaka Word attachment inaccessible. | 2026-12-17 follow-up: FY2027 Toyonaka guidelines inspected from supplied official document; Teikyo and Fukuoka Futaba recruitment notices directly rechecked. No August appointment confirmed. Other follow-up leads pending independent source recheck. | 2026-12-19: seven previously directory-only prefectures reviewed (Nagano, Tochigi, Yamanashi, Shiga, Kyoto, Mie, Ibaraki); MEXT contact, recruitment and case directories rechecked; combined priority-region searches including selected city names (Nagano, Matsumoto, Kanazawa, Toyama, Fukui), English job-board search and Hokuriku Gakuin official recruitment reviewed. No new qualifying vacancy or August appointment verified. Shiga PDF first page visually checked; remaining text reviewed selectively. Municipal and private-school coverage incomplete. | 2026-12-20: six directory-only prefectures investigated (Nara, Wakayama, Tottori, Shimane, Okayama, Hiroshima; Shimane and Okayama partial/indexed). MEXT contact, historical recruitment and case directories checked; combined priority-region and selected city searches, Japanese/English private-school searches; Tanaka Gakuen four-page PDF visually checked. Okayama PDF direct retrieval and Seto SOLAN alternate page failed; no August vacancy verified. Municipal coverage incomplete.",
   "nationalSources": [
     {
       "label": "MEXT guidance and external professionals",
@@ -585,8 +585,8 @@
       "prefecture": "Nara",
       "japanese": "奈良県",
       "phone": "0742-27-9805",
-      "review": "Directory only",
-      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route.",
+      "review": "Recommendation framework verified",
+      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route. | 2026-12-20: Employer/appointing authority recommendation required; no individual applications. Official page updated 2026-08-19; separate temporary-license procedure. No vacancy or award timing verified.",
       "sources": [
         {
           "label": "Licensing authority / official guidance",
@@ -595,6 +595,10 @@
         {
           "label": "MEXT contact directory",
           "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        },
+        {
+          "label": "Official licensing procedure",
+          "url": "https://www.pref.nara.lg.jp/n165/p116006.html"
         }
       ]
     },
@@ -603,8 +607,8 @@
       "prefecture": "Wakayama",
       "japanese": "和歌山県",
       "phone": "073-441-3650",
-      "review": "Directory only",
-      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route.",
+      "review": "Recommendation framework verified",
+      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route. | 2026-12-20: All ES/JHS/HS subjects, ES subject-specific; employer advance consultation, document review and expert interview (written review possible in specified cases); award March 31. Separate public special recruitment examination exists; no vacancy verified.",
       "sources": [
         {
           "label": "Licensing authority / official guidance",
@@ -621,8 +625,8 @@
       "prefecture": "Tottori",
       "japanese": "鳥取県",
       "phone": "0857-26-7510",
-      "review": "Directory only",
-      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route.",
+      "review": "Exam-linked public selection",
+      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route. | 2026-12-20: Public route requires passing special recruitment selection for experienced professionals without ordinary license; private route through prospective school followed by licensing assessment. No current vacancy verified.",
       "sources": [
         {
           "label": "Licensing authority / official guidance",
@@ -639,8 +643,8 @@
       "prefecture": "Shimane",
       "japanese": "島根県",
       "phone": "0852-22-6606",
-      "review": "Directory only",
-      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route.",
+      "review": "Official procedure indexed",
+      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route. | 2026-12-20: Official fee ¥5,000; MEXT directory requires individual advance consultation with licensing staff. Special-license-specific processing time and selection not verified; no vacancy.",
       "sources": [
         {
           "label": "Licensing authority / official guidance",
@@ -657,8 +661,8 @@
       "prefecture": "Okayama",
       "japanese": "岡山県",
       "phone": "086-226-7579",
-      "review": "Directory only",
-      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route.",
+      "review": "Recommendation framework indexed",
+      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route. | 2026-12-20: Official indexed PDF: applications by end October, document/interview/committee assessment, award March 1; ¥6,500; municipal and private recommendation channels; non-Japanese applicants submit residence certificate. Direct PDF retrieval failed; screenshots unavailable. No vacancy verified.",
       "sources": [
         {
           "label": "Licensing authority / official guidance",
@@ -667,6 +671,10 @@
         {
           "label": "MEXT contact directory",
           "url": "https://www.mext.go.jp/a_menu/shotou/kyoin/mext_01468.html"
+        },
+        {
+          "label": "Official licensing procedure",
+          "url": "https://www.pref.okayama.jp/uploaded/life/923155_9000721_misc.pdf"
         }
       ]
     },
@@ -675,8 +683,8 @@
       "prefecture": "Hiroshima",
       "japanese": "広島県",
       "phone": "082-513-4921",
-      "review": "Directory only",
-      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route.",
+      "review": "Recommendation framework verified",
+      "details": "MEXT contact and official link indexed. Local eligibility, exam requirement, recruitment and timing not yet reviewed. Not evidence of an available route. | 2026-12-20: Rolling special-license applications; approximately three months after receipt; ¥5,200. ES/JHS/HS; employer recommendation and residence card for non-Japanese applicants. Published experience evidence includes 36 months relevant corporate/foreign educational work or educational personnel service; ALT acceptance not explicit. No vacancy verified.",
       "sources": [
         {
           "label": "Licensing authority / official guidance",
@@ -1205,6 +1213,31 @@
         {
           "label": "Employer advertisement on JALT",
           "url": "https://jalt-publications.org/jobs/30201-full-time-teacher-changqinjiangshidanren"
+        }
+      ]
+    },
+    {
+      "id": "tanaka-gakuen-native-fy27",
+      "employer": "Tanaka Gakuen Ritsumeikan Keisho Elementary School",
+      "japanese": "田中学園立命館慶祥小学校 常勤講師（英語ネイティブ）",
+      "prefecture": "Hokkaido",
+      "category": "Separate private-school recruitment",
+      "status": "Advertised; deadline December 31, 2026",
+      "level": "Elementary",
+      "license": "Japanese ordinary license not mandatory for TESOL/TEFL/CELTA route; special-license sponsorship unverified",
+      "exam": "Documents, online aptitude test, interview and demo lesson",
+      "fit": "Native English and bachelor required; TESOL/TEFL/CELTA or equivalent by March 2027 OR both ordinary JHS/HS English licenses. Foreign school teaching qualification and functional Japanese preferred. ALT experience substitution not stated.",
+      "timing": "Deadline 2026-12-31; rolling selection; start 2027-04-01 required; August start unverified.",
+      "contact": "recruit@tanakagakuen.ed.jp; 011-558-1721",
+      "details": "Full-time annual contract, up to four renewals; salary per corporation rules. Sapporo or partner elementary school; English and Sapporo immersion subjects. Classroom management, subject instruction, parent communication and school duties. Visa sponsorship and driving requirements not stated. All four pages of official FY2027 PDF visually checked.",
+      "sources": [
+        {
+          "label": "Official recruitment page",
+          "url": "https://tanakagakuen.ed.jp/recruit"
+        },
+        {
+          "label": "FY2027 official guidelines PDF",
+          "url": "https://tanakagakuen.ed.jp/private/uploads/images/tgrk_saiyouyoukou_native2027_2.pdf"
         }
       ]
     }
