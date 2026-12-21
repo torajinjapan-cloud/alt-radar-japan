@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-20",
-  "coverage": "Dec 20: priority-region and Noto queries, nationwide Japanese/English searches, official municipal notices and PDFs, ALT Direct hiring list, public-sector index, GaijinPot and Jobs in Japan results; combined queries targeting Hello Work and other boards. No new qualifying priority-region or August start surfaced. Dispatch excluded; Gifu Portuguese support role excluded. Individual private schools and other boards not comprehensively checked; Iruma Word form retrieval failed.",
+  "asOf": "2026-12-22",
+  "coverage": "Dec 22 JST: six combined Japanese/English searches targeting priority regions and nationwide, municipal notices, Hello Work, ALT Direct, public-sector aggregator, Indeed, GaijinPot, Jobs in Japan; JALT and Ohayo Sensei targeted without new match. Komoro secondary lead conflicts with updated official list; verify only. Miyakonojo closed. Tokushima administrative ALT support role excluded from ALT vacancy count. No confirmed new August start. Other boards and individual private schools not comprehensively checked.",
   "records": [
     {
       "id": "niigata-27",
@@ -235,20 +235,20 @@
       "employer": "Miyakonojo City",
       "japanese": "都城市",
       "prefecture": "Miyazaki",
-      "status": "Open",
+      "status": "Closed",
       "cycle": "FY2027",
       "start": null,
       "deadline": "2026-12-21",
       "pay": "¥2,630/hour (planned)",
       "compatibility": "Unknown",
-      "details": "8:30–12:30, up to 20 hours/week, one to four ES/JHS; transport allowance if eligible, June/December bonuses. Local residence requirement. Bring résumé and residence card copy to BOE. Interview and mock lesson. 0986-23-9544. Start not confirmed.",
+      "details": "8:30–12:30, up to 20 hours/week, one to four ES/JHS; transport allowance if eligible, June/December bonuses. Local residence requirement. Bring résumé and residence card copy to BOE. Interview and mock lesson. 0986-23-9544. Start not confirmed. Dec 22: advertised deadline passed.",
       "sources": [
         {
           "label": "Official notice",
           "url": "https://www.city.miyakonojo.miyazaki.jp/soshiki/59/90650.html"
         }
       ],
-      "indexed": "2026-12-16"
+      "indexed": "2026-12-22"
     },
     {
       "id": "tajiri-27",
@@ -933,6 +933,54 @@
         }
       ],
       "indexed": "2026-12-20"
+    },
+    {
+      "id": "komoro-27",
+      "employer": "Komoro City",
+      "japanese": "小諸市 英語指導助手（ALT）",
+      "prefecture": "Nagano",
+      "status": "Verify",
+      "cycle": "FY2027 rolling intake lead",
+      "start": null,
+      "deadline": null,
+      "pay": "¥2,140/hour (secondary listing; unconfirmed)",
+      "compatibility": "Unknown",
+      "details": "Secondary listing reports five ES/JHS ALT posts and Dec 14 2026 17:00 initial deadline. Official general FY2027 guidelines accept applications after that deadline, but updated Dec 21 job list has no identifiable ALT/English entry. Confirm whether filled or withdrawn; not a confirmed vacancy. General guidelines exempt ALT from Japanese nationality restriction, generally require ordinary driving licence, and use interview selection. Contact 0267-22-1700 ext 2331/2332. Hours, benefits, visa, language and August start unverified. Excel form retrieval failed.",
+      "sources": [
+        {
+          "label": "Official recruitment page",
+          "url": "https://www.city.komoro.lg.jp/official/shisei_machizukuri/gyoseijoho/shokuinboshuusaiyou/18686.html"
+        },
+        {
+          "label": "Guidelines",
+          "url": "https://www.city.komoro.lg.jp/material/files/group/2/bosyuyoukou9.pdf"
+        },
+        {
+          "label": "Dec 21 job list",
+          "url": "https://www.city.komoro.lg.jp/material/files/group/2/shokuinsaiyou1221.pdf"
+        },
+        {
+          "label": "Résumé",
+          "url": "https://www.city.komoro.lg.jp/material/files/group/2/saiyourireki9.pdf"
+        },
+        {
+          "label": "Application",
+          "url": "https://www.city.komoro.lg.jp/material/files/group/2/saiyoumousikomi.pdf"
+        },
+        {
+          "label": "Excel forms",
+          "url": "https://www.city.komoro.lg.jp/material/files/group/2/saiyourirekimousikomi.xlsx"
+        },
+        {
+          "label": "Pay table",
+          "url": "https://www.city.komoro.lg.jp/material/files/group/2/kyuuyo8.pdf"
+        },
+        {
+          "label": "Secondary listing",
+          "url": "https://koumuinjob.jp/jobs/d770ba10ffddf55e7b1c8f53"
+        }
+      ],
+      "indexed": "2026-12-22"
     }
   ]
 }
