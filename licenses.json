@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-21",
-  "coverage": "Initial research: all 47 prefectures indexed via MEXT directory, selected prefectural guidance reviewed, two municipal FY2027 notices indexed (same city), other precedent and framework records identified. Not an exhaustive crawl of municipal sites, and no August 2027 appointment confirmed. Current Munakata attachments not retrievable; exact terms must be confirmed. Directory links may be stale. Additional review identified Chiba's matching register and Kanagawa private-school selection framework; Nagasaki exam-linked backup. No claim of nationwide municipal completion. | 2026-12-17: MEXT directory and case FAQ, priority-region combined searches, six Tohoku prefectural guidance pages, Tokyo, Toyonaka municipal notices and historical PDF, private school search (Suma and Momoyama ordinary license required), MEXT IB job index. No new confirmed priority-region or August start. Individual municipalities and job boards not exhaustively searched; FY2027 Toyonaka Word attachment inaccessible. | 2026-12-17 follow-up: FY2027 Toyonaka guidelines inspected from supplied official document; Teikyo and Fukuoka Futaba recruitment notices directly rechecked. No August appointment confirmed. Other follow-up leads pending independent source recheck. | 2026-12-19: seven previously directory-only prefectures reviewed (Nagano, Tochigi, Yamanashi, Shiga, Kyoto, Mie, Ibaraki); MEXT contact, recruitment and case directories rechecked; combined priority-region searches including selected city names (Nagano, Matsumoto, Kanazawa, Toyama, Fukui), English job-board search and Hokuriku Gakuin official recruitment reviewed. No new qualifying vacancy or August appointment verified. Shiga PDF first page visually checked; remaining text reviewed selectively. Municipal and private-school coverage incomplete. | 2026-12-20: six directory-only prefectures investigated (Nara, Wakayama, Tottori, Shimane, Okayama, Hiroshima; Shimane and Okayama partial/indexed). MEXT contact, historical recruitment and case directories checked; combined priority-region and selected city searches, Japanese/English private-school searches; Tanaka Gakuen four-page PDF visually checked. Okayama PDF direct retrieval and Seto SOLAN alternate page failed; no August vacancy verified. Municipal coverage incomplete. | 2026-12-21: nine remaining directory-only prefectures reviewed via official indexed guidance (Tokushima, Kagawa, Ehime, Kochi, Saga, Kumamoto, Oita, Miyazaki, Kagoshima); MEXT contact, historical recruitment and case directories opened; combined priority-region and Japanese/English private-school searches, Hokuriku Gakuin ordinary-license requirement rechecked. Seto SOLAN bilingual indexed employer notice reviewed; direct retrieval failed, sponsorship unverified. No new confirmed August vacancy. Attachments not fully reviewed; municipal and school coverage incomplete.",
+  "asOf": "2026-12-22",
+  "coverage": "Initial research: all 47 prefectures indexed via MEXT directory, selected prefectural guidance reviewed, two municipal FY2027 notices indexed (same city), other precedent and framework records identified. Not an exhaustive crawl of municipal sites, and no August 2027 appointment confirmed. Current Munakata attachments not retrievable; exact terms must be confirmed. Directory links may be stale. Additional review identified Chiba's matching register and Kanagawa private-school selection framework; Nagasaki exam-linked backup. No claim of nationwide municipal completion. | 2026-12-17: MEXT directory and case FAQ, priority-region combined searches, six Tohoku prefectural guidance pages, Tokyo, Toyonaka municipal notices and historical PDF, private school search (Suma and Momoyama ordinary license required), MEXT IB job index. No new confirmed priority-region or August start. Individual municipalities and job boards not exhaustively searched; FY2027 Toyonaka Word attachment inaccessible. | 2026-12-17 follow-up: FY2027 Toyonaka guidelines inspected from supplied official document; Teikyo and Fukuoka Futaba recruitment notices directly rechecked. No August appointment confirmed. Other follow-up leads pending independent source recheck. | 2026-12-19: seven previously directory-only prefectures reviewed (Nagano, Tochigi, Yamanashi, Shiga, Kyoto, Mie, Ibaraki); MEXT contact, recruitment and case directories rechecked; combined priority-region searches including selected city names (Nagano, Matsumoto, Kanazawa, Toyama, Fukui), English job-board search and Hokuriku Gakuin official recruitment reviewed. No new qualifying vacancy or August appointment verified. Shiga PDF first page visually checked; remaining text reviewed selectively. Municipal and private-school coverage incomplete. | 2026-12-20: six directory-only prefectures investigated (Nara, Wakayama, Tottori, Shimane, Okayama, Hiroshima; Shimane and Okayama partial/indexed). MEXT contact, historical recruitment and case directories checked; combined priority-region and selected city searches, Japanese/English private-school searches; Tanaka Gakuen four-page PDF visually checked. Okayama PDF direct retrieval and Seto SOLAN alternate page failed; no August vacancy verified. Municipal coverage incomplete. | 2026-12-21: nine remaining directory-only prefectures reviewed via official indexed guidance (Tokushima, Kagawa, Ehime, Kochi, Saga, Kumamoto, Oita, Miyazaki, Kagoshima); MEXT contact, historical recruitment and case directories opened; combined priority-region and Japanese/English private-school searches, Hokuriku Gakuin ordinary-license requirement rechecked. Seto SOLAN bilingual indexed employer notice reviewed; direct retrieval failed, sponsorship unverified. No new confirmed August vacancy. Attachments not fully reviewed; municipal and school coverage incomplete. | 2026-12-22: MEXT three directories reopened; combined priority-region and selected city searches (Niigata, Kanazawa, Toyama, Fukui, Nagano, Matsumoto, Gifu), Japanese/English private-school and JALT-targeted searches. Toyama indexed guidance rechecked, direct retrieval failed; Niigata official schedule reopened. Seirei Christopher rolling private recruitment verified in bilingual PDFs (both Japanese pages visually checked); Hokuriku Gakuin and Seto SOLAN indexed notices rechecked. No August appointment confirmed; municipal coverage incomplete.",
   "nationalSources": [
     {
       "label": "MEXT guidance and external professionals",
@@ -306,7 +306,7 @@
       "japanese": "新潟県",
       "phone": "025-280-5629",
       "review": "Recommendation framework verified",
-      "details": "Nomination through prospective employer; posted 2022 schedule: application by end of August, assessment in October, award in December. Confirm current dates and whether expedited awards or August appointments exist.",
+      "details": "Nomination through prospective employer; posted 2022 schedule: application by end of August, assessment in October, award in December. Confirm current dates and whether expedited awards or August appointments exist. | 2026-12-22: official page directly reopened; still dated 2022-12-07 and lists August submission, October assessment, December award. No newer schedule verified.",
       "sources": [
         {
           "label": "Licensing authority / official guidance",
@@ -324,7 +324,7 @@
       "japanese": "富山県",
       "phone": "076-444-3439",
       "review": "Official indexed lead",
-      "details": "Special license page found in search index; direct retrieval unavailable. Employer requirements and appointment practice not yet individually assessed.",
+      "details": "Special license page found in search index; direct retrieval unavailable. Employer requirements and appointment practice not yet individually assessed. | 2026-12-22: indexed official page updated 2026-03-26 confirms employer recommendation, no individual application, and selected subject recruitment conditional on special license after passing selection. Direct retrieval still failed; criteria PDF and English scope unverified.",
       "sources": [
         {
           "label": "Licensing authority / official guidance",
@@ -1275,6 +1275,35 @@
         {
           "label": "Separate Japanese FY2027 teacher recruitment",
           "url": "https://www.seto-solan.ed.jp/recruit/"
+        }
+      ]
+    },
+    {
+      "id": "seirei-christopher-native-homeroom-rolling-2026",
+      "employer": "Seirei Christopher Global School, Elementary Division",
+      "japanese": "聖隷クリストファーグローバルスクール初等部",
+      "prefecture": "Shizuoka",
+      "category": "Separate private-school recruitment",
+      "status": "Rolling recruitment advertised; checked 2026-12-22; closes when filled",
+      "level": "Elementary; English-medium homeroom, English among eligible specializations",
+      "license": "Explicit alternative for candidates meeting Japanese special teaching license requirements; actual employer nomination and award not confirmed",
+      "exam": "Private document screening, interview (online possible), demonstration lesson, possible short writing test; no ordinary public recruitment exam listed",
+      "fit": "Native English, bachelor or higher; existing elementary license OR special-license eligibility including about 600 hours of relevant classroom instruction at accredited school and about three years subject experience. ALT hours acceptance unconfirmed. Conversational Japanese preferred; foreign license and TEFL/TESOL or practical experience considered. Support for school Christian ethos required, personal religion not required.",
+      "timing": "September 2026 notice; rolling until filled; start negotiable; August 2027 not confirmed; contract period individually agreed",
+      "contact": "elementary-school@seirei.ac.jp; 053-415-8130",
+      "details": "Full-time private elementary homeroom teacher, not ALT or ESL; Article 1 school in Hamamatsu, English immersion and IB PYP. Monthly gross ¥250,000–450,000 including allowances; bonus benchmark four months of base salary annually; relocation, housing and retirement benefits subject to conditions. Visa sponsorship, driving, exact nomination process and license award timing unspecified. Main page mentions existing license but detailed bilingual guidelines explicitly offer special-license eligibility alternative. Japanese PDF both pages visually checked; English PDF text checked.",
+      "sources": [
+        {
+          "label": "Official recruitment announcement",
+          "url": "https://www.seirei.ac.jp/elementary-school/202609_intl_teacher_recruitment/"
+        },
+        {
+          "label": "Japanese recruitment guidelines",
+          "url": "https://www.seirei.ac.jp/elementary-school/wp-content/uploads/2026/09/202609_SCGE_recruitment_Intl_JP.pdf"
+        },
+        {
+          "label": "English recruitment guidelines",
+          "url": "https://www.seirei.ac.jp/elementary-school/wp-content/uploads/2026/09/202609_SCGE_recruitment_Intl_EN.pdf"
         }
       ]
     }
