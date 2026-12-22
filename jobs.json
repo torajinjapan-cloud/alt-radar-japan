@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-22",
-  "coverage": "Dec 22 JST: six combined Japanese/English searches targeting priority regions and nationwide, municipal notices, Hello Work, ALT Direct, public-sector aggregator, Indeed, GaijinPot, Jobs in Japan; JALT and Ohayo Sensei targeted without new match. Komoro secondary lead conflicts with updated official list; verify only. Miyakonojo closed. Tokushima administrative ALT support role excluded from ALT vacancy count. No confirmed new August start. Other boards and individual private schools not comprehensively checked.",
+  "asOf": "2026-12-23",
+  "coverage": "Dec 23 JST: priority-region and nationwide Japanese/English searches, ALT Direct homepage, municipal notices and PDFs, targeted Hello Work, Indeed, GaijinPot, JALT, Ohayo Sensei, 求人ボックス, スタンバイ, キュウサク queries. New Nagaoka adjacent instructional support role, not conventional ALT; Niigata and Fujiidera application periods now open. No confirmed new August start. Individual boards, private schools and other requested sources not comprehensively searched.",
   "records": [
     {
       "id": "niigata-27",
       "employer": "Niigata City",
       "japanese": "新潟市",
       "prefecture": "Niigata",
-      "status": "Upcoming",
+      "status": "Open",
       "cycle": "FY2027",
       "start": "2027-04-01",
       "deadline": "2027-01-22",
@@ -44,7 +44,7 @@
           "url": "https://www.city.niigata.lg.jp/kosodate/gakko/oshirase/20200821saiyousenkou.files/261125rirekisyo.docx"
         }
       ],
-      "indexed": "2026-12-18"
+      "indexed": "2026-12-23"
     },
     {
       "id": "nagano-26",
@@ -99,13 +99,13 @@
       "employer": "Fujiidera City",
       "japanese": "藤井寺市",
       "prefecture": "Osaka",
-      "status": "Upcoming",
+      "status": "Open",
       "cycle": "FY2027",
       "start": "2027-04-01",
       "deadline": "2027-01-08",
-      "pay": "FY2026 reference ¥325,000/month",
+      "pay": "¥325,000/month (FY2026 reference)",
       "compatibility": "Earlier than Aug 2027",
-      "details": "Dec 21–Jan 8, weekdays 09:00–17:30. FY2027 salary not confirmed; ES/JHS experience preferred. 072-939-1402. Start cycle should be confirmed in original notice.",
+      "details": "Dec 21–Jan 8, weekdays 09:00–17:30. FY2027 salary not confirmed; ES/JHS experience preferred. 072-939-1402. Start cycle should be confirmed in original notice. Dec 23: official PDF confirms two posts, 7.5h/day, weekdays, 10 days annual leave, social insurance, secondary employment allowed, degree and conversational Japanese, prior experience preferred; application by mail or in person Dec 21–Jan 8, office 9:00–17:30; interview and mock lesson after screening. Annualized reference ¥3,900,000 if 12 months paid. Contact 072-939-1402.",
       "sources": [
         {
           "label": "Official notice",
@@ -116,7 +116,7 @@
           "url": "https://www.city.fujiidera.lg.jp/material/files/group/4/R9_bosyuuyoukou.pdf"
         }
       ],
-      "indexed": "2026-12-16"
+      "indexed": "2026-12-23"
     },
     {
       "id": "tochigi-27",
@@ -981,6 +981,34 @@
         }
       ],
       "indexed": "2026-12-22"
+    },
+    {
+      "id": "nagaoka-26-march-instructor",
+      "employer": "Nagaoka City",
+      "japanese": "長岡市 英語指導員（会計年度任用職員）",
+      "prefecture": "Niigata",
+      "status": "Eligibility concern",
+      "cycle": "FY2026 March appointment — adjacent instructional support, not conventional ALT",
+      "start": "2027-03-01",
+      "deadline": "2027-01-15",
+      "pay": "¥246,096/month",
+      "compatibility": "March start; native-level Japanese required; August unconfirmed",
+      "details": "One municipal English instructional support position, March 1–31 2027, renewal based on performance. Elementary school visits, lesson and assessment planning, materials, team teaching and English education promotion. Weekdays 8:30–17:00, 60-minute break; paid leave proportional to term; health, pension, employment and accident insurance; commuting and school travel allowance; conditional June/December bonuses; no raises or retirement allowance. Native-level Japanese, Eiken 2 or TOEIC 650 or equivalent, driving license and own car used regularly. Application Dec 22–Jan 15 at 17:00 arrival; form, English proficiency proof, Hello Work referral if issued; in person or simplified registered mail. Screening and bilingual interview Feb 1. Contact 0258-39-2249. No verified Hello Work number, visa or nationality condition. One-month contract; no annual salary implied.",
+      "sources": [
+        {
+          "label": "Official recruitment notice",
+          "url": "https://www.city.nagaoka.niigata.jp/shisei/cate03/saiyou/english.html"
+        },
+        {
+          "label": "Official guidelines PDF",
+          "url": "https://www.city.nagaoka.niigata.jp/shisei/cate03/saiyou/file/english-01.pdf"
+        },
+        {
+          "label": "Application Word (retrieval failed)",
+          "url": "https://www.city.nagaoka.niigata.jp/shisei/cate03/saiyou/file/english-02.docx"
+        }
+      ],
+      "indexed": "2026-12-23"
     }
   ]
 }
