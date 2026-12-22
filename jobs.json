@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-23",
-  "coverage": "Dec 23 JST: priority-region and nationwide Japanese/English searches, ALT Direct homepage, municipal notices and PDFs, targeted Hello Work, Indeed, GaijinPot, JALT, Ohayo Sensei, 求人ボックス, スタンバイ, キュウサク queries. New Nagaoka adjacent instructional support role, not conventional ALT; Niigata and Fujiidera application periods now open. No confirmed new August start. Individual boards, private schools and other requested sources not comprehensively searched.",
+  "coverage": "Dec 23 JST: priority-region and nationwide Japanese/English searches, ALT Direct homepage, municipal notices and PDFs, targeted Hello Work, Indeed, GaijinPot, JALT, Ohayo Sensei, 求人ボックス, スタンバイ, キュウサク queries. New Nagaoka adjacent instructional support role, not conventional ALT; Niigata and Fujiidera application periods now open. No confirmed new August start. Individual boards, private schools and other requested sources not comprehensively searched. Additional Dec 23 pass: priority-region combined queries, nationwide Japanese/English, ALT Direct homepage and hiring-cycle index, targeted Hello Work and job aggregators, GaijinPot/JALT query. Toyokawa and Sakura (Chiba) expired deadlines confirmed from official sources; Iruma alternate official link verified. No new August vacancy identified. No Space tool available.",
   "records": [
     {
       "id": "niigata-27",
@@ -559,17 +559,21 @@
       "employer": "Toyokawa City",
       "japanese": "豊川市",
       "prefecture": "Aichi",
-      "status": "Verify",
+      "status": "Closed",
       "cycle": "FY2027",
       "start": "2027-04-01",
-      "deadline": null,
+      "deadline": "2026-12-03",
       "pay": "Unverified",
       "compatibility": "Earlier than Aug 2027",
-      "details": "AET notice; own car required, English-speaking background and overseas cultural familiarity. Deadline/status unverified.",
+      "details": "AET notice; own car required, English-speaking background and overseas cultural familiarity. Deadline/status unverified. Official notice updated Nov 5 confirms Dec 3 deadline, now expired; Mon–Thu 8:30–16:30, Fri 8:30–15:15; several hires; screening and interview; Japanese-format résumé and residence card in person at Otowa office 3F. Contact 0533-88-8033. Salary not stated.",
       "sources": [
         {
           "label": "Official notice",
           "url": "https://www.city.toyokawa.lg.jp/soshiki/kyoikuiinkai/gakokyoiku/2/2/9/31804.html"
+        },
+        {
+          "label": "Official current notice",
+          "url": "https://www.city.toyokawa.lg.jp/kosodate_kyoiku/sho_chugakko/1/31807.html"
         }
       ],
       "indexed": "2026-12-16"
@@ -579,17 +583,21 @@
       "employer": "Sakura City",
       "japanese": "佐倉市",
       "prefecture": "Chiba",
-      "status": "Verify",
+      "status": "Closed",
       "cycle": "FY2027",
-      "start": null,
-      "deadline": null,
-      "pay": "Unverified",
-      "compatibility": "Unknown",
-      "details": "Distinct from さくら市 in Tochigi. Deadline, pay, start and status not yet verified.",
+      "start": "2027-04-01",
+      "deadline": "2026-12-09",
+      "pay": "¥3,330/hour (expected)",
+      "compatibility": "Earlier than Aug 2027",
+      "details": "Distinct from さくら市 in Tochigi. Deadline, pay, start and status not yet verified. Official English PDF confirms Nov 9–Dec 9 application, interview Dec 22, Apr 1 2027–Mar 31 2028 appointment; expected hourly ¥3,330, June/December allowances, commuting allowance, health/pension/employment/workers compensation insurance. Résumé, residence card, qualification certificate, driving license copy, declaration and A4 student-learning essay in English or Japanese; post or hand delivery, no email. Screening, bilingual interview and mock lesson. Contact Guidance Section, Mido. Hours and renewal unverified.",
       "sources": [
         {
           "label": "Official notice and PDF",
           "url": "https://www.city.sakura.lg.jp/soshiki/shidoka/oshirase/19880.html"
+        },
+        {
+          "label": "Official English recruitment PDF",
+          "url": "https://www.city.sakura.lg.jp/material/files/group/59/ALT_e.pdf"
         }
       ],
       "indexed": "2026-12-16"
@@ -930,6 +938,10 @@
         {
           "label": "Application Word (linked; retrieval failed)",
           "url": "https://www.city.iruma.saitama.jp/material/files/group/55/application.docx"
+        },
+        {
+          "label": "Alternate official recruitment page",
+          "url": "https://www.city.iruma.saitama.jp/252/saiyo_jinzai/15526.html"
         }
       ],
       "indexed": "2026-12-20"
