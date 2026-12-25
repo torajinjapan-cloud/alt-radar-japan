@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-23",
-  "coverage": "Dec 23 JST: priority-region and nationwide Japanese/English searches, ALT Direct homepage, municipal notices and PDFs, targeted Hello Work, Indeed, GaijinPot, JALT, Ohayo Sensei, 求人ボックス, スタンバイ, キュウサク queries. New Nagaoka adjacent instructional support role, not conventional ALT; Niigata and Fujiidera application periods now open. No confirmed new August start. Individual boards, private schools and other requested sources not comprehensively searched. Additional Dec 23 pass: priority-region combined queries, nationwide Japanese/English, ALT Direct homepage and hiring-cycle index, targeted Hello Work and job aggregators, GaijinPot/JALT query. Toyokawa and Sakura (Chiba) expired deadlines confirmed from official sources; Iruma alternate official link verified. No new August vacancy identified. No Space tool available.",
+  "asOf": "2026-12-26",
+  "coverage": "Dec 23 JST: priority-region and nationwide Japanese/English searches, ALT Direct homepage, municipal notices and PDFs, targeted Hello Work, Indeed, GaijinPot, JALT, Ohayo Sensei, 求人ボックス, スタンバイ, キュウサク queries. New Nagaoka adjacent instructional support role, not conventional ALT; Niigata and Fujiidera application periods now open. No confirmed new August start. Individual boards, private schools and other requested sources not comprehensively searched. Additional Dec 23 pass: priority-region combined queries, nationwide Japanese/English, ALT Direct homepage and hiring-cycle index, targeted Hello Work and job aggregators, GaijinPot/JALT query. Toyokawa and Sakura (Chiba) expired deadlines confirmed from official sources; Iruma alternate official link verified. No new August vacancy identified. No Space tool available.\nDec 26 JST: separate search queries for Ishikawa/Wajima/Anamizu, Toyama, Fukui, Niigata, Nagano, Gifu; nationwide Japanese and summer-cycle queries, ALT Direct homepage/calendar, targeted Hello Work, Indeed/GaijinPot/Jobs in Japan, JALT/Ohayo Sensei/Reddit/Japan Source Signal, 求人ボックス/スタンバイ/キュウサク queries. Official Tsu replacement and Nagano historical cycle verified; four expired deadlines updated; no new confirmed Aug 2027 start. Individual municipal sites, private schools and job boards not comprehensively checked. Space tools unavailable.",
   "records": [
     {
       "id": "niigata-27",
@@ -53,18 +53,34 @@
       "prefecture": "Nagano",
       "status": "Historical",
       "cycle": "FY2026",
-      "start": null,
-      "deadline": null,
-      "pay": "Unverified",
+      "start": "2026-08-01",
+      "deadline": "2026-05-22",
+      "pay": "¥335,000/month (FY2026 historical reference)",
       "compatibility": "Historical",
-      "details": "Previous cycle started August 1, 2026. Monitor 2027 summer recruitment; no new vacancy confirmed. Prior application route for experienced ALTs.",
+      "details": "Previous cycle started August 1, 2026. Monitor 2027 summer recruitment; no new vacancy confirmed. Prior application route for experienced ALTs. Official 2026 cycle: nine positions, Aug 1 2026–July 31 2027; deadline May 22 at 17:00, posted Apr 27, interview June 9. Annual base ¥4,020,000; 8:30–16:15, 45-minute break, weekends/holidays/year-end off, four social insurance types, commuting allowance, no housing allowance. Prefectural high schools and occasional special education school visits. Native-equivalent English, high-school teaching qualification or equivalent experience desirable, relocation if needed, other contracts must end before start. Email application form, passport/visa, diploma, existing contract if applicable to kyogaku-koko@pref.nagano.lg.jp; 026-235-7433. No FY2027 notice confirmed.",
       "sources": [
         {
           "label": "Prior recruitment PDF",
           "url": "https://www.pref.nagano.lg.jp/kyoiku/kyogaku/koko/documents/boshuannaijapanese2026.pdf"
+        },
+        {
+          "label": "Official notice",
+          "url": "https://www.pref.nagano.lg.jp/kyoiku/kyogaku/koko/2024dhalt.html"
+        },
+        {
+          "label": "English guidelines",
+          "url": "https://www.pref.nagano.lg.jp/kyoiku/kyogaku/koko/documents/guidetoalt-recruitment2026.pdf"
+        },
+        {
+          "label": "Application Word (retrieval failed)",
+          "url": "https://www.pref.nagano.lg.jp/kyoiku/kyogaku/koko/documents/06r8nonjetaltapplicationform.docx"
+        },
+        {
+          "label": "Medical form",
+          "url": "https://www.pref.nagano.lg.jp/kyoiku/kyogaku/koko/documents/examplemedicalexaminationreport.pdf"
         }
       ],
-      "indexed": "2026-12-16"
+      "indexed": "2026-12-26"
     },
     {
       "id": "ebetsu-27",
@@ -255,13 +271,13 @@
       "employer": "Tajiri Town",
       "japanese": "田尻町",
       "prefecture": "Osaka",
-      "status": "Open",
+      "status": "Closed",
       "cycle": "FY2027",
       "start": "2027-04-01",
       "deadline": "2026-12-25",
       "pay": "¥297,211/month",
       "compatibility": "Earlier than Aug 2027",
-      "details": "Contract to Mar 31, 2028; annual base ¥3,566,532, listed bonus 4.7 months subject to eligibility/proration; transportation, renewal possible. ES/JHS and preschool. Native English and university education.",
+      "details": "Contract to Mar 31, 2028; annual base ¥3,566,532, listed bonus 4.7 months subject to eligibility/proration; transportation, renewal possible. ES/JHS and preschool. Native English and university education. Dec 26: listed Dec 25 application/registration deadline passed; no extension verified.",
       "sources": [
         {
           "label": "Official recruitment notice",
@@ -272,27 +288,31 @@
           "url": "https://koumuinjob.jp/jobs/714150184fe0c0ce1a6c317d"
         }
       ],
-      "indexed": "2026-12-16"
+      "indexed": "2026-12-26"
     },
     {
       "id": "tsu-27",
       "employer": "Tsu City",
       "japanese": "津市",
       "prefecture": "Mie",
-      "status": "Verify",
-      "cycle": "FY2027",
-      "start": null,
+      "status": "Open",
+      "cycle": "FY2026 February replacement",
+      "start": "2027-02-01",
       "deadline": "2026-12-28",
-      "pay": "¥2,465/hour",
-      "compatibility": "Unknown",
-      "details": "About five days/week, team teaching, materials, plans and English events. Tsu BOE. 2027 advertisement references FY2026 Japanese guideline; verify contract dates. Hello Work 24030-16145961.",
+      "pay": "¥345,000/month (¥2,465/hour reference)",
+      "compatibility": "Earlier than Aug 2027; ends March 2027",
+      "details": "About five days/week, team teaching, materials, plans and English events. Tsu BOE. 2027 advertisement references FY2026 Japanese guideline; verify contract dates. Hello Work 24030-16145961. Dec 26 official Hello Work verification: one replacement, Feb 1–Mar 31 2027, conditional renewal, direct employment, ¥345,000 monthly (hourly amount is reference only), no bonus, commuting up to ¥31,600/month, 8:30–16:15 with 45-minute break, five days/week, four insurance types, statutory leave, degree and native-equivalent English required, teaching license/experience and driving desirable. Application deadline Dec 28, may close early; Hello Work referral expiry Feb 28 is not application deadline. Mail/email résumé, recommendation, essay, certificates, referral unless online self-application. Screening then interview; screening result by Jan 8. Guidelines obtainable from Hello Work or employer email 226-3164@city.tsu.lg.jp; 059-229-3288. Visa/Japanese requirements not verified.",
       "sources": [
         {
           "label": "Hello Work mirror",
           "url": "https://hello-work.info/job/2403016145961/"
+        },
+        {
+          "label": "Official Hello Work",
+          "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=dispDetailBtn&kJKbn=1&kJNo=2403016145961&screenId=GECA110010"
         }
       ],
-      "indexed": "2026-12-16"
+      "indexed": "2026-12-26"
     },
     {
       "id": "shinhidaka-27",
@@ -323,20 +343,20 @@
       "employer": "Sakura City",
       "japanese": "さくら市",
       "prefecture": "Tochigi",
-      "status": "Open",
+      "status": "Closed",
       "cycle": "FY2027",
       "start": "2027-04-01",
       "deadline": "2026-12-25",
       "pay": "¥15,892–19,261/day",
       "compatibility": "Earlier than Aug 2027",
-      "details": "About 8 hires; deadline 17:00. 7h/day; ES/JHS/preschool, degree/equivalent, native English, some Japanese, work status, ordinary driver license. Mail/bring designated résumé, medical exam after selection.",
+      "details": "About 8 hires; deadline 17:00. 7h/day; ES/JHS/preschool, degree/equivalent, native English, some Japanese, work status, ordinary driver license. Mail/bring designated résumé, medical exam after selection. Dec 26: listed Dec 25 application/registration deadline passed; no extension verified.",
       "sources": [
         {
           "label": "Official notice and forms",
           "url": "https://www.city.tochigi-sakura.lg.jp/education/000037/000225/p004864.html"
         }
       ],
-      "indexed": "2026-12-16"
+      "indexed": "2026-12-26"
     },
     {
       "id": "higashimiyoshi-27",
@@ -383,20 +403,20 @@
       "employer": "Kitanakagusuku Village",
       "japanese": "北中城村",
       "prefecture": "Okinawa",
-      "status": "Registration",
+      "status": "Closed",
       "cycle": "FY2027",
       "start": "2027-04-01",
       "deadline": "2026-12-25",
       "pay": "Unverified",
       "compatibility": "Earlier than Aug 2027",
-      "details": "Registration deadline postmark. April 2027–March 2028. ALT inclusion reported by specialist index; verify attached role list.",
+      "details": "Registration deadline postmark. April 2027–March 2028. ALT inclusion reported by specialist index; verify attached role list. Dec 26: listed Dec 25 application/registration deadline passed; no extension verified.",
       "sources": [
         {
           "label": "Official registration and forms",
           "url": "https://www.vill.kitanakagusuku.lg.jp/topics/3063.html"
         }
       ],
-      "indexed": "2026-12-16"
+      "indexed": "2026-12-26"
     },
     {
       "id": "yamanakako-27",
@@ -423,13 +443,13 @@
       "employer": "Kijimadaira Village",
       "japanese": "木島平村",
       "prefecture": "Nagano",
-      "status": "Eligibility concern",
+      "status": "Closed",
       "cycle": "FY2027",
       "start": "2027-04-01",
       "deadline": "2026-12-25",
       "pay": "¥280,000+/month (secondary)",
       "compatibility": "Earlier than Aug 2027",
-      "details": "Secondary listing says Japanese nationality required; confirm original notice. Driver license, ES/JHS experience, village/neighbor residency by April 1. Part-time JHS, one position. Deadline 17:00.",
+      "details": "Secondary listing says Japanese nationality required; confirm original notice. Driver license, ES/JHS experience, village/neighbor residency by April 1. Part-time JHS, one position. Deadline 17:00. Dec 26: listed Dec 25 application/registration deadline passed; no extension verified.",
       "sources": [
         {
           "label": "Official notice",
@@ -440,7 +460,7 @@
           "url": "https://koumuinjob.jp/jobs/e4ca15fa00fa8bf5510ec6b8"
         }
       ],
-      "indexed": "2026-12-16"
+      "indexed": "2026-12-26"
     },
     {
       "id": "iida-27",
@@ -650,17 +670,21 @@
       "status": "Closed",
       "cycle": "FY2027",
       "start": null,
-      "deadline": null,
+      "deadline": "2026-11-15",
       "pay": "Unverified",
       "compatibility": "Unknown",
-      "details": "Application closed; other details not extracted.",
+      "details": "Application closed; other details not extracted. Official deadline 23:59; applications closed.",
       "sources": [
         {
           "label": "Official notice",
           "url": "https://www.city.tsukuba.lg.jp/soshikikarasagasu/kyoikukyokukyoikusomuka/gyomuannai/syokuinbosyu/12767.html"
+        },
+        {
+          "label": "Official recruitment notice",
+          "url": "https://www.city.tsukuba.lg.jp/shisei/shokuinboshu/rinji/12768.html"
         }
       ],
-      "indexed": "2026-12-16"
+      "indexed": "2026-12-26"
     },
     {
       "id": "warabi-27",
