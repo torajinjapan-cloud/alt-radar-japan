@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-26",
-  "coverage": "Dec 23 JST: priority-region and nationwide Japanese/English searches, ALT Direct homepage, municipal notices and PDFs, targeted Hello Work, Indeed, GaijinPot, JALT, Ohayo Sensei, 求人ボックス, スタンバイ, キュウサク queries. New Nagaoka adjacent instructional support role, not conventional ALT; Niigata and Fujiidera application periods now open. No confirmed new August start. Individual boards, private schools and other requested sources not comprehensively searched. Additional Dec 23 pass: priority-region combined queries, nationwide Japanese/English, ALT Direct homepage and hiring-cycle index, targeted Hello Work and job aggregators, GaijinPot/JALT query. Toyokawa and Sakura (Chiba) expired deadlines confirmed from official sources; Iruma alternate official link verified. No new August vacancy identified. No Space tool available.\nDec 26 JST: separate search queries for Ishikawa/Wajima/Anamizu, Toyama, Fukui, Niigata, Nagano, Gifu; nationwide Japanese and summer-cycle queries, ALT Direct homepage/calendar, targeted Hello Work, Indeed/GaijinPot/Jobs in Japan, JALT/Ohayo Sensei/Reddit/Japan Source Signal, 求人ボックス/スタンバイ/キュウサク queries. Official Tsu replacement and Nagano historical cycle verified; four expired deadlines updated; no new confirmed Aug 2027 start. Individual municipal sites, private schools and job boards not comprehensively checked. Space tools unavailable.",
+  "asOf": "2027-01-02",
+  "coverage": "Dec 23 JST: priority-region and nationwide Japanese/English searches, ALT Direct homepage, municipal notices and PDFs, targeted Hello Work, Indeed, GaijinPot, JALT, Ohayo Sensei, 求人ボックス, スタンバイ, キュウサク queries. New Nagaoka adjacent instructional support role, not conventional ALT; Niigata and Fujiidera application periods now open. No confirmed new August start. Individual boards, private schools and other requested sources not comprehensively searched. Additional Dec 23 pass: priority-region combined queries, nationwide Japanese/English, ALT Direct homepage and hiring-cycle index, targeted Hello Work and job aggregators, GaijinPot/JALT query. Toyokawa and Sakura (Chiba) expired deadlines confirmed from official sources; Iruma alternate official link verified. No new August vacancy identified. No Space tool available.\nDec 26 JST: separate search queries for Ishikawa/Wajima/Anamizu, Toyama, Fukui, Niigata, Nagano, Gifu; nationwide Japanese and summer-cycle queries, ALT Direct homepage/calendar, targeted Hello Work, Indeed/GaijinPot/Jobs in Japan, JALT/Ohayo Sensei/Reddit/Japan Source Signal, 求人ボックス/スタンバイ/キュウサク queries. Official Tsu replacement and Nagano historical cycle verified; four expired deadlines updated; no new confirmed Aug 2027 start. Individual municipal sites, private schools and job boards not comprehensively checked. Space tools unavailable.\nJan 2 JST: nationwide Japanese search, six separate priority-region queries, ALT Direct homepage and Niigata/Gifu registry results, targeted Abiko and Isesaki/Ebetsu/Iruma search; Hello Work Iida historical result. Isesaki official notice verified; Tsu deadline passed; Abiko secondary summary added. No new confirmed August start. Other boards and private schools not systematically checked; Space tool unavailable.",
   "records": [
     {
       "id": "niigata-27",
@@ -295,13 +295,13 @@
       "employer": "Tsu City",
       "japanese": "津市",
       "prefecture": "Mie",
-      "status": "Open",
+      "status": "Closed",
       "cycle": "FY2026 February replacement",
       "start": "2027-02-01",
       "deadline": "2026-12-28",
       "pay": "¥345,000/month (¥2,465/hour reference)",
       "compatibility": "Earlier than Aug 2027; ends March 2027",
-      "details": "About five days/week, team teaching, materials, plans and English events. Tsu BOE. 2027 advertisement references FY2026 Japanese guideline; verify contract dates. Hello Work 24030-16145961. Dec 26 official Hello Work verification: one replacement, Feb 1–Mar 31 2027, conditional renewal, direct employment, ¥345,000 monthly (hourly amount is reference only), no bonus, commuting up to ¥31,600/month, 8:30–16:15 with 45-minute break, five days/week, four insurance types, statutory leave, degree and native-equivalent English required, teaching license/experience and driving desirable. Application deadline Dec 28, may close early; Hello Work referral expiry Feb 28 is not application deadline. Mail/email résumé, recommendation, essay, certificates, referral unless online self-application. Screening then interview; screening result by Jan 8. Guidelines obtainable from Hello Work or employer email 226-3164@city.tsu.lg.jp; 059-229-3288. Visa/Japanese requirements not verified.",
+      "details": "About five days/week, team teaching, materials, plans and English events. Tsu BOE. 2027 advertisement references FY2026 Japanese guideline; verify contract dates. Hello Work 24030-16145961. Dec 26 official Hello Work verification: one replacement, Feb 1–Mar 31 2027, conditional renewal, direct employment, ¥345,000 monthly (hourly amount is reference only), no bonus, commuting up to ¥31,600/month, 8:30–16:15 with 45-minute break, five days/week, four insurance types, statutory leave, degree and native-equivalent English required, teaching license/experience and driving desirable. Application deadline Dec 28, may close early; Hello Work referral expiry Feb 28 is not application deadline. Mail/email résumé, recommendation, essay, certificates, referral unless online self-application. Screening then interview; screening result by Jan 8. Guidelines obtainable from Hello Work or employer email 226-3164@city.tsu.lg.jp; 059-229-3288. Visa/Japanese requirements not verified. Jan 2 review: advertised deadline Dec 28 passed; no extension verified.",
       "sources": [
         {
           "label": "Hello Work mirror",
@@ -312,7 +312,7 @@
           "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=dispDetailBtn&kJKbn=1&kJNo=2403016145961&screenId=GECA110010"
         }
       ],
-      "indexed": "2026-12-26"
+      "indexed": "2027-01-02"
     },
     {
       "id": "shinhidaka-27",
@@ -888,7 +888,7 @@
           "url": "https://koumuinjob.jp/jobs/0ee8f98c76534e8d6afa8cb1"
         }
       ],
-      "indexed": "2026-12-18"
+      "indexed": "2027-01-02"
     },
     {
       "id": "narashino-26-summer",
@@ -1045,6 +1045,26 @@
         }
       ],
       "indexed": "2026-12-23"
+    },
+    {
+      "id": "isesaki-27",
+      "employer": "Isesaki City",
+      "japanese": "伊勢崎市",
+      "prefecture": "Gunma",
+      "status": "Open",
+      "cycle": "FY2027",
+      "start": "2027-04-01",
+      "deadline": "2027-01-08",
+      "pay": "¥335,000–360,000/month (FY2026 reference, by year of service)",
+      "compatibility": "April start; existing contract must end before appointment",
+      "details": "Official notice updated Dec 28. 16 ALT positions; contract through 2028-03-31; conditional annual renewal. 7 hours/day excluding 45-minute break. ES/JHS/secondary schools, occasional kindergarten, materials, training, extracurricular and global activities. Degree or equivalent; native-English-country citizenship or equivalent proficiency with TESOL/TEFL; work authorization covering contract; Japanese sufficient for staff meetings; local residence/commute. FY2026 first-year monthly ¥335,000, second ¥345,000, third ¥355,000, fourth+ ¥360,000; commuting allowance; FY2027 budget pending. Deadline receipt Jan 8, in person 17:15; tracked mail or hand delivery. Form 1, consent form 2, passport/residence proof, diploma, teaching qualification if applicable. Official page links four PDFs; individual URLs not retrieved. Bonus, leave, selection and contact not verified.",
+      "sources": [
+        {
+          "label": "Official recruitment notice and forms",
+          "url": "https://www.city.isesaki.lg.jp/gyoseijoho/saiyo/19663.html"
+        }
+      ],
+      "indexed": "2027-01-02"
     }
   ]
 }
